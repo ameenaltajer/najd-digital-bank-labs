@@ -1,0 +1,9 @@
+ID,Finding,Asset,Zone on the map,CVE (if any),CVSS base,On CISA KEV? (Y/N),EPSS %,Likelihood (1-5),Impact (1-5),Score (L x I),Rank,Treatment (Mitigate/Transfer/Avoid/Accept),Owner (a role),Due,One line for the board
+F1,"Internet-facing SSL VPN appliance runs FortiOS with CVE-2024-21762, patch not applied",Remote access VPN,Internet edge,CVE-2024-21762,,,,,,,,,,,
+F2,"Log4j CVE-2021-44228 found on a test server with no network path to production or the internet",Isolated test server,Data center (isolated),CVE-2021-44228,,,,,,,,,,,
+F3,"Transfer receipt endpoint needs no login, and receipt IDs are sequential (from Lab 3)",Instant Transfer API,Internet edge,,,,,,,,,,,,
+F4,"Any logged-in customer can read any account by changing accountId (from Lab 3)",Instant Transfer API,Internet edge,,,,,,,,,,,,
+F5,"Mobile app tokens last 365 days and carry national ID and IBAN in clear (from Lab 3)",Mobile app / auth service,Internet edge,,,,,,,,,,,,
+F6,"Card-printing vendor account on the procurement portal has no MFA",Vendor access,Cloud and vendors,,,,,,,,,,,,
+F7,"Six core-banking admins share one administrator password",Core banking,Data center,,,,,,,,,,,,
+F8,"18% of staff clicked the last phishing simulation; 4% entered a password",People,Corporate network,,,,,,,,,,,,

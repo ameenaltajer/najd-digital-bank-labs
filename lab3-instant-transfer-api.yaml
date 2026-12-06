@@ -1,0 +1,150 @@
+openapi: 3.0.3
+info:
+  title: Najd Digital Bank - Instant Transfer API
+  version: 1.4.0
+  description: |
+    Mobile banking API behind the new "Instant Transfer" button.
+    FICTIONAL. Built for BIBF training. Every name, number and domain is synthetic.
+
+    Paste this whole file into https://editor.swagger.io to read it.
+servers:
+  - url: https://api.najdbank.example/v1
+security:
+  - bearerAuth: []
+
+paths:
+  /auth/login:
+    post:
+      summary: Customer login (username + password)
+      security: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                username: { type: string }
+                password: { type: string }
+      responses:
+        "200":
+          description: Login OK. Returns a JWT that is valid for 365 days.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  access_token: { type: string }
+                  expires_in: { type: integer, example: 31536000 }
+        "401":
+          description: Wrong username or password
+
+  /accounts/{accountId}:
+    get:
+      summary: Get account details
+      description: Returns the account for the given accountId.
+      parameters:
+        - name: accountId
+          in: path
+          required: true
+          schema: { type: string, example: "ACC-100482" }
+      responses:
+        "200":
+          description: Account details
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Account"
+
+  /beneficiaries:
+    post:
+      summary: Add a new beneficiary
+      description: The beneficiary can receive instant transfers immediately.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                name: { type: string }
+                iban: { type: string, example: "SA0380000000608010167519" }
+                nickname: { type: string }
+      responses:
+        "201":
+          description: Beneficiary added and active
+
+  /transfers/instant:
+    post:
+      summary: Send an instant transfer (sarie)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [fromAccountId, beneficiaryIban, amount]
+              properties:
+                fromAccountId: { type: string, example: "ACC-100482" }
+                beneficiaryIban: { type: string }
+                amount: { type: number, minimum: 1, example: 1500 }
+                currency: { type: string, example: "SAR" }
+                note: { type: string }
+      responses:
+        "200":
+          description: Transfer sent
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  transferId: { type: string, example: "TRX-2026120600017" }
+                  status: { type: string, example: "COMPLETED" }
+
+  /transfers/{transferId}/receipt:
+    get:
+      summary: Download a transfer receipt (shared by link with the beneficiary)
+      security: []
+      parameters:
+        - name: transferId
+          in: path
+          required: true
+          schema: { type: string, example: "TRX-2026120600017" }
+      responses:
+        "200":
+          description: Receipt with sender name, sender IBAN, beneficiary, amount and time
+
+  /admin/customers:
+    get:
+      summary: Search all customers (operations team)
+      parameters:
+        - name: search
+          in: query
+          schema: { type: string }
+      responses:
+        "200":
+          description: Matching customers with full profile
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Account"
+
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+  schemas:
+    Account:
+      type: object
+      properties:
+        accountId: { type: string }
+        holderName: { type: string }
+        nationalId: { type: string, example: "1087654321" }
+        iban: { type: string }
+        mobile: { type: string, example: "+9665XXXXXXXX" }
+        balance: { type: number }
+        dailyLimitSar: { type: number, example: 20000 }

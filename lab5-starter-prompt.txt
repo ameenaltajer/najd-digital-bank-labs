@@ -1,0 +1,31 @@
+LAB 5 - BUILD YOUR OWN RISK TOOL WITH AI
+Use ChatGPT (Canvas) or Claude (Artifacts). Free accounts are enough.
+Paste ONLY your Lab 4 register. It is synthetic. Never paste real bank data into a public AI tool.
+
+---------------------------------------------------------------- copy from here
+
+You are helping a cybersecurity risk analyst at a bank.
+
+Build a single-page web app (one HTML file, no external libraries) that shows
+a 5 x 5 risk heat map. Likelihood runs 1 to 5 along the bottom, impact runs
+1 to 5 up the side. Color the cells green, amber and red by score
+(likelihood x impact): 1-6 green, 8-12 amber, 15-25 red.
+
+Place each risk below as a small labeled dot in the right cell. Clicking a
+dot shows its finding, owner, treatment and the one line for the board.
+Under the map, list the top 3 risks by score with a short reason each.
+
+Show it as a preview I can click, not only as code.
+
+Here is my risk register (CSV):
+
+<paste your Lab 4 register here>
+
+---------------------------------------------------------------- to here
+
+THEN CHECK THE AI'S WORK (this is the real lab):
+1. Is every risk in the right cell? Check three by hand.
+2. Did it change any of your scores, owners or wording without telling you?
+3. Is the top 3 the same as your team's top 3? If not, who is right, and why?
+4. Ask it one follow-up: "Add a toggle that shows the map before and after treatment."
+5. Write down one thing it got wrong. Every team must find at least one.
