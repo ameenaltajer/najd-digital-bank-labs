@@ -1,0 +1,49 @@
+LAB 4 - TABLETOP: RUN THE INCIDENT            Whole class, 55 minutes
+A tabletop is a rehearsal. Nobody touches a keyboard. You talk through what you would
+do, in your role, as the facts arrive. There is no script and no perfect answer.
+
+THE CLOCK
+The story time is Sunday 6 December, starting 09:10.
+The trainer reads a new fact (an "inject") about every 7 minutes. Six in total.
+After each one the Incident Commander has 5 minutes to get a decision out of the room.
+
+THE NINE ROLES (one each; with fewer people, merge the pairs marked *)
+1. INCIDENT COMMANDER   Runs the room. Asks, decides, sets the next check-in time.
+                        Does not do the technical work. Owns the severity level.
+2. SOC ANALYST A *      Holds the timeline from Lab 2. Answers "what do we know?"
+3. SOC ANALYST B *      Hunts for what we do not know yet. Answers "what should we check?"
+4. IT OPERATIONS        Owns the VPN, Active Directory, mail and the workstations.
+                        The only one who can disable, isolate, reset or shut down.
+5. HEAD OF PAYMENTS     Owns the payment hub, SWIFT, sarie and the 10:00 approval batch.
+                        Knows what it costs to stop payments, per hour.
+6. LEGAL AND COMPLIANCE Owns the regulator, the law and the contracts. Decides what must
+                        be reported, to whom, and by when.
+7. COMMUNICATIONS       Owns every word that leaves the bank: customers, press, staff.
+8. VENDOR MANAGER       Owns the relationship with Gulf Print & Packaging and the
+                        vendor portal. Knows who to call there.
+9. CISO                 Accountable to the CEO and the board. Approves anything that
+                        stops the business. Asks the hard question each round.
+
+A SCRIBE keeps the decision log (lab4-decision-log.txt). With nine people, the
+Vendor Manager is also the scribe.
+
+RULES OF THE ROOM
+- Speak in role. "As Head of Payments, I will not stop sarie unless ..."
+- Decisions need an owner and a time. "Someone should" is not a decision.
+- You may ask the trainer for any fact. The answer may be "you do not know yet".
+- Use lab4-containment-options.csv: every option costs something.
+- It is fine to disagree. The Incident Commander decides, the CISO can overrule.
+
+EACH ROUND, THE INCIDENT COMMANDER ASKS
+1. What do we know now that we did not know five minutes ago?
+2. What is the worst thing that can happen in the next hour?
+3. What do we do, who does it, by when?
+4. Who else needs to know?
+
+SEVERITY (Najd Digital Bank policy IR-01, fictional)
+SEV 1 Critical  Money or customer data lost, or payments at risk right now.
+                Crisis team, CEO informed, regulator notified within 2 hours of classification.
+SEV 2 High      Confirmed compromise of a privileged account or a critical system, contained.
+                Regulator notified the same business day.
+SEV 3 Medium    One user account or one PC, no access to critical systems.
+SEV 4 Low       Blocked attempt, no impact.

@@ -1,0 +1,44 @@
+LAB 5 - THE NOTIFICATION TO THE REGULATOR          Same teams, last 10 minutes
+
+Najd Digital Bank policy IR-01 (fictional): a SEV 1 incident is notified to the
+regulator within 2 hours of classification, with updates as facts change, and a full
+report after closure. In real life the clock and the channel are set by SAMA's rules
+and by your own bank's procedure. Know where that procedure is before you need it.
+
+WHO MAY NEED TO BE TOLD (decide for each: yes or no, by whom, by when)
+[ ] SAMA                     the banking regulator
+[ ] The data protection authority   personal data left the bank (customer list, supplier IBANs)
+[ ] The receiving banks      to freeze and recall the transfers
+[ ] The affected customers   whose accounts were read or debited
+[ ] Gulf Print & Packaging   their mailbox is compromised too
+[ ] The police / cybercrime unit
+[ ] The cyber insurer
+[ ] The board and the CEO
+
+THE FIRST NOTIFICATION: WHAT GOES IN (keep it to half a page)
+1. Who we are and who to call back (a name, a role, a phone number that works today)
+2. What happened, in three lines
+3. When it started, when we found it, when we classified it
+4. What is affected: services, customers, money, data
+5. What we have done so far
+6. What we do not know yet
+7. When we will send the next update
+
+WHAT STAYS OUT
+- Guesses about who the attacker is
+- Blame
+- Numbers you cannot support from a log
+- Technical detail the reader cannot use
+
+WRITE IT (use AI for a first draft if you like, then check every fact)
+To:
+Subject:
+Body:
+
+
+
+
+THEN ANSWER
+1. Which sentence in your notification are you least sure of? What would confirm it?
+2. The transfer API kept no audit trail. How does that change what you can tell the regulator?
+3. Communications asks for one line for customers. Write it.

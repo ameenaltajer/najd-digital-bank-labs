@@ -1,0 +1,64 @@
+LAB 3 - WRITE A DETECTION RULE WITH AI               Pairs, 35 minutes
+Use ChatGPT or Claude. Free accounts are enough.
+File: lab3-test-logs.csv   one week of sign-in events, Sunday 29 November to Saturday 5 December.
+It is synthetic, so you may upload or paste it. Never do this with real bank logs.
+
+THE JOB
+The alerts in Lab 1 fired, but nobody could tell them from the noise.
+Write ONE rule that would have caught this attack on Thursday or Friday, with as few false alarms as you can.
+
+STEP 1 - ASK FOR A FIRST RULE (5 min)                ------------ copy from here
+
+You are a detection engineer in a bank SOC. We use Elastic Security.
+Our sign-in log has these fields:
+timestamp, system (M365, AD, VPN, VENDOR-PORTAL), event (signin-success,
+signin-failed, password-ok, mfa-push-sent, mfa-denied, mfa-timeout, mfa-approved,
+mfa-device-registered, inbox-rule-created, password-reset, account-created,
+group-member-added, vpn-connect, vpn-disconnect, rdp-logon), user, source_ip,
+country, target, detail.
+
+Write a detection rule for password attacks against staff accounts.
+Give me:
+1. The rule in plain English, in one sentence.
+2. The rule as an Elastic query (KQL or ES|QL) with its threshold and time window.
+3. Which MITRE ATT&CK technique it covers.
+4. Two ways it could raise a false alarm, and one attack it would miss.
+
+                                                     ------------ to here
+
+STEP 2 - TEST IT ON THE WEEK (10 min)
+Upload lab3-test-logs.csv to the same chat and ask:
+
+  "Run this rule against the attached log by hand. List every time it would fire:
+   time, user or source, number of events. Do not skip any."
+
+Then check the AI's answer yourself. Open the CSV, filter the event column, and count.
+The AI is often wrong about counts. Find one place where it is.
+
+STEP 3 - JUDGE IT (5 min)
+  How many times did it fire in the week?        ____
+  How many of those were the real attack?        ____
+  How many were false alarms? Who caused them?   ____
+  Did it miss any part of the attack? Which?     ____
+
+STEP 4 - MAKE IT BETTER (10 min)
+Tell the AI what you found, in your own words, and ask for a second version. Ideas:
+  - Count different USERS per source address, not failures per user.
+  - Look at the MFA events: several denials or timeouts, then an approval.
+  - A new MFA device registered minutes after a sign-in from a new country.
+  - An account created and added to a privileged group within 10 minutes, with no ticket.
+Test again. The goal: fires on the attack, and on nothing else in the week.
+
+STEP 5 - WRITE IT DOWN (5 min)
+  Rule name:
+  In one sentence:
+  Query:
+  Threshold and window:
+  ATT&CK technique:
+  Fired in the test week:  ___ times   real: ___   false: ___
+  What it still misses:
+  Who gets the alert, and what do they do first:
+
+BONUS
+Ask the AI for the same rule in Sigma format. Paste it into https://uncoder.io and
+translate it to Splunk, Microsoft Sentinel and Elastic. One rule, three products.

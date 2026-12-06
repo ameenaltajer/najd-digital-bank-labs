@@ -1,0 +1,29 @@
+LAB 1 - WORK THE ALERT QUEUE                      Teams of three, 25 minutes
+File: lab1-alert-queue.csv (open it in Excel or Google Sheets)
+
+It is Sunday 08:00. Twelve alerts are waiting. Nobody has touched them.
+
+FOR EACH ALERT, FILL THE FIVE EMPTY COLUMNS
+1. Verdict    TP = true positive, something bad really happened
+              FP = false positive, the activity is legitimate
+              Need more = you cannot decide without one more fact (write which fact)
+2. Priority   P1 critical, P2 high, P3 medium, P4 low. YOUR priority, not the tool's.
+3. Action     Close, Escalate to Tier 2, or Ask (who, and what)
+4. Linked to  If this alert belongs with another one, write its ID
+5. Note       One line a tired Tier 2 analyst can act on:
+              who, what, when, what I checked, what I think it is
+
+THREE QUESTIONS TO ANSWER AS A TEAM
+A. Some of these alerts are one story. Which ones, and in what order?
+B. The tool gave three alerts a "High". Do you agree with any of them?
+C. If you could call ONE person right now, who is it, and what do you ask?
+
+ROLES IN THE ROOM
+Reader   shares the screen and reads each alert aloud
+Skeptic  argues the opposite verdict for 20 seconds
+Scribe   fills the sheet and presents
+
+HINTS (read only if stuck after 10 minutes)
+- Sort by who_or_what, then by source. Do any names or addresses repeat?
+- An address starting 10.99.8 is a VPN user. The evidence column says whose.
+- A ticket number is a reason. No ticket is a question.

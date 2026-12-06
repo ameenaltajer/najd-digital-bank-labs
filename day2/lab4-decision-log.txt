@@ -1,0 +1,35 @@
+LAB 4 - DECISION LOG                       Scribe: ____________________
+Incident name: ______________________      Incident Commander: ____________________
+
+Write every decision, even "we decided to wait". The regulator and the review will
+ask for this page. If it is not written here, it did not happen.
+
+Story time | Inject | What we knew               | Decision                    | Owner (role)   | Done by | Why (one line)
+-----------+--------+----------------------------+-----------------------------+----------------+---------+----------------
+09:10      |   1    |                            |                             |                |         |
+           |        |                            |                             |                |         |
+           |   2    |                            |                             |                |         |
+           |        |                            |                             |                |         |
+           |   3    |                            |                             |                |         |
+           |        |                            |                             |                |         |
+           |   4    |                            |                             |                |         |
+           |        |                            |                             |                |         |
+           |   5    |                            |                             |                |         |
+           |        |                            |                             |                |         |
+           |   6    |                            |                             |                |         |
+
+SEVERITY
+First level set: SEV ___ at ______ by ____________   Changed to: SEV ___ at ______  Why: ____________
+
+WHO WE TOLD, AND WHEN
+CEO ____:____   SAMA ____:____   Receiving banks ____:____   Gulf Print & Packaging ____:____
+Customers ____:____   Staff ____:____   Press ____:____   Other: ____________________
+
+OPEN QUESTIONS (what we still do not know)
+1.
+2.
+3.
+
+AFTER THE DRILL (2 minutes, each person)
+One thing we did well:
+One thing that was missing from the room (a person, a phone number, a fact, a rule):

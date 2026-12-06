@@ -1,0 +1,52 @@
+LAB 5 - THE REPORT TO THE CISO                Teams of three, 30 minutes
+One page. She reads it in the car on the way to the board.
+You may ask ChatGPT or Claude to draft it from your Lab 2 timeline and your Lab 4
+decision log. Then check every time, name and number against your own timeline.
+The AI will invent at least one. Find it before the CISO does.
+
+--------------------------------------------------------------------------------
+INCIDENT REPORT - NAJD DIGITAL BANK                         Classification: Confidential
+Incident: ____________________   Severity: SEV ___   Status: Open / Contained / Closed
+Prepared by: ____________________   Date and time: ____________________
+
+1. WHAT HAPPENED (five lines, no jargon)
+
+
+
+2. TIMELINE (the six to eight events that matter, with times)
+   Thu 3 Dec 11:20   Phishing email from a real supplier reaches procurement
+   ...
+
+3. IMPACT
+   Money confirmed lost:            SAR ____________   (how do we know?)
+   Money stopped:                   SAR ____________
+   Data that left the bank:         ____________________
+   Customers affected:              ____________________
+   Systems and accounts affected:   ____________________
+   Still unknown:                   ____________________
+
+4. ROOT CAUSE
+   The control that failed or was missing. Not the person who clicked.
+   Ask "why" until you reach something the bank can fix.
+
+
+5. WHAT WE DID (containment, with times)
+
+
+6. WHAT CHANGES (five actions)
+   #  | Action                                   | Owner (a role) | Due
+   1  |                                          |                |
+   2  |                                          |                |
+   3  |                                          |                |
+   4  |                                          |                |
+   5  |                                          |                |
+
+7. WHAT WE NEED FROM YOU (one decision the CISO must make today)
+
+--------------------------------------------------------------------------------
+BEFORE YOU SEND IT, CHECK
+[ ] Every time in the report is in your timeline
+[ ] No name is blamed. The root cause is a control
+[ ] "Unknown" is written where you do not know. No guesses dressed as facts
+[ ] A board member could read section 1 without asking a question
+[ ] Every action has an owner and a date

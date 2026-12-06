@@ -1,0 +1,140 @@
+timestamp,src_host,src_ip,user,method,url,status,bytes_out,bytes_in,category
+2026-12-03T02:00:07+03:00,BKP01,10.20.8.30,svc-backup,PUT,https://backup.cloud-vault.example/najd/nightly,200,2162452990,512,Cloud backup (approved)
+2026-12-03T08:06:20+03:00,WS-RSK-004,10.20.34.14,risk.analyst04,GET,https://news-gulf.example/business,200,670,188543,News
+2026-12-03T08:06:41+03:00,WS-CC-112,10.20.40.112,cc.agent12,GET,https://news-gulf.example/business,200,892,398962,News
+2026-12-03T08:10:13+03:00,BR27-PC-02,10.31.27.12,teller.027,GET,https://mail.najdbank.example/owa/,200,479,299348,Internal
+2026-12-03T08:13:57+03:00,WS-HR-002,10.20.33.12,hr.officer02,GET,https://mail.najdbank.example/owa/,200,375,782244,Internal
+2026-12-03T08:23:34+03:00,WS-IT-009,10.20.5.19,it.ops03,GET,https://hr-cloud.example/leave,200,699,601082,Business software
+2026-12-03T08:29:38+03:00,WS-CC-112,10.20.40.112,cc.agent12,GET,https://news-gulf.example/business,200,499,369200,News
+2026-12-03T08:33:26+03:00,BR14-PC-03,10.31.14.20,teller.014,GET,https://cdn.office-suite.example/assets/app.js,200,523,388952,Business software
+2026-12-03T08:33:47+03:00,WS-TRS-001,10.20.61.11,treasury.dealer01,GET,https://mail.najdbank.example/owa/,200,357,194215,Internal
+2026-12-03T08:34:23+03:00,WS-PROC-014,10.20.31.14,n.aldossari,GET,https://mail.najdbank.example/owa/,200,762,6636,Internal
+2026-12-03T08:35:05+03:00,WS-TRS-001,10.20.61.11,treasury.dealer01,GET,https://news-gulf.example/business,200,316,266069,News
+2026-12-03T08:35:20+03:00,BR09-PC-01,10.31.9.11,branch.mgr09,GET,https://news-gulf.example/business,200,900,775522,News
+2026-12-03T08:35:25+03:00,WS-IT-009,10.20.5.19,it.ops03,GET,https://maps.example/route,200,392,705728,Travel
+2026-12-03T08:36:10+03:00,WS-CC-112,10.20.40.112,cc.agent12,GET,https://cdn.office-suite.example/assets/app.js,200,840,226503,Business software
+2026-12-03T08:47:04+03:00,WS-CC-112,10.20.40.112,cc.agent12,GET,https://maps.example/route,200,378,230207,Travel
+2026-12-03T08:47:21+03:00,BR14-PC-03,10.31.14.20,teller.014,GET,https://updates.endpoint-av.example/defs/latest,200,898,296551,Software updates
+2026-12-03T08:50:02+03:00,WS-IT-007,10.20.5.17,m.alshehri,GET,https://updates.endpoint-av.example/defs/latest,200,620,819405,Software updates
+2026-12-03T08:51:26+03:00,WS-IT-007,10.20.5.17,m.alshehri,GET,https://hr-cloud.example/leave,200,752,554982,Business software
+2026-12-03T08:55:30+03:00,BR27-PC-02,10.31.27.12,teller.027,GET,https://cdn.office-suite.example/assets/app.js,200,311,406144,Business software
+2026-12-03T08:56:15+03:00,BR09-PC-01,10.31.9.11,branch.mgr09,GET,https://hr-cloud.example/leave,200,871,177523,Business software
+2026-12-03T09:16:08+03:00,WS-IT-003,10.20.5.13,k.alharbi,GET,https://weather.example/riyadh,200,521,4947,News
+2026-12-03T09:20:14+03:00,WS-PROC-014,10.20.31.14,n.aldossari,GET,https://www.gulfprint.example/catalog,200,410,380112,Business
+2026-12-03T09:35:17+03:00,WS-FIN-031,10.20.32.31,ap.clerk01,GET,https://mail.najdbank.example/owa/,200,459,409383,Internal
+2026-12-03T09:38:52+03:00,WS-HR-002,10.20.33.12,hr.officer02,GET,https://search.example/?q=sama+circular,200,765,144526,Search
+2026-12-03T09:41:50+03:00,BR14-PC-03,10.31.14.20,teller.014,GET,https://cdn.office-suite.example/assets/app.js,200,394,375719,Business software
+2026-12-03T09:47:34+03:00,WS-IT-009,10.20.5.19,it.ops03,GET,https://maps.example/route,200,584,455539,Travel
+2026-12-03T09:52:21+03:00,BR27-PC-02,10.31.27.12,teller.027,GET,https://updates.endpoint-av.example/defs/latest,200,352,419509,Software updates
+2026-12-03T09:54:49+03:00,BR27-PC-02,10.31.27.12,teller.027,GET,https://intranet.najdbank.example/home,200,472,360855,Internal
+2026-12-03T10:02:40+03:00,WS-FIN-031,10.20.32.31,ap.clerk01,GET,https://www.alrawabi-fm.example/invoices,200,388,120440,Business
+2026-12-03T10:04:43+03:00,WS-AUD-001,10.20.35.11,audit.officer01,GET,https://mail.najdbank.example/owa/,200,557,522726,Internal
+2026-12-03T10:07:22+03:00,WS-IT-007,10.20.5.17,m.alshehri,GET,https://cdn.office-suite.example/assets/app.js,200,341,629046,Business software
+2026-12-03T10:09:55+03:00,WS-IT-009,10.20.5.19,it.ops03,GET,https://search.example/?q=sama+circular,200,550,761106,Search
+2026-12-03T10:12:04+03:00,BR09-PC-01,10.31.9.11,branch.mgr09,GET,https://cdn.office-suite.example/assets/app.js,200,536,332015,Business software
+2026-12-03T10:14:44+03:00,WS-FIN-032,10.20.32.32,ap.clerk02,GET,https://intranet.najdbank.example/home,200,343,833036,Internal
+2026-12-03T10:18:24+03:00,WS-AUD-001,10.20.35.11,audit.officer01,GET,https://intranet.najdbank.example/home,200,888,473279,Internal
+2026-12-03T10:18:54+03:00,WS-HR-002,10.20.33.12,hr.officer02,GET,https://updates.endpoint-av.example/defs/latest,200,522,630053,Software updates
+2026-12-03T10:26:57+03:00,WS-FIN-022,10.20.32.22,r.almutairi,GET,https://hr-cloud.example/leave,200,880,823020,Business software
+2026-12-03T10:34:17+03:00,WS-IT-007,10.20.5.17,m.alshehri,GET,https://maps.example/route,200,525,382985,Travel
+2026-12-03T10:36:25+03:00,WS-FIN-032,10.20.32.32,ap.clerk02,GET,https://mail.najdbank.example/owa/,200,619,717873,Internal
+2026-12-03T10:37:38+03:00,WS-RSK-004,10.20.34.14,risk.analyst04,GET,https://hr-cloud.example/leave,200,513,893318,Business software
+2026-12-03T10:39:04+03:00,WS-FIN-031,10.20.32.31,ap.clerk01,GET,https://mail.najdbank.example/owa/,200,626,810869,Internal
+2026-12-03T10:53:38+03:00,WS-HR-002,10.20.33.12,hr.officer02,GET,https://hr-cloud.example/leave,200,830,706247,Business software
+2026-12-03T10:57:33+03:00,WS-FIN-031,10.20.32.31,ap.clerk01,GET,https://hr-cloud.example/leave,200,826,355333,Business software
+2026-12-03T11:00:04+03:00,WS-IT-003,10.20.5.13,k.alharbi,GET,https://intranet.najdbank.example/home,200,761,848363,Internal
+2026-12-03T11:00:11+03:00,WS-PROC-014,10.20.31.14,n.aldossari,GET,https://search.example/?q=sama+circular,200,572,35575,Search
+2026-12-03T11:00:59+03:00,PAYWS-01,10.20.60.11,s.alqahtani,GET,https://hr-cloud.example/leave,200,610,891200,Business software
+2026-12-03T11:07:26+03:00,BR09-PC-01,10.31.9.11,branch.mgr09,GET,https://intranet.najdbank.example/home,200,725,748990,Internal
+2026-12-03T11:13:46+03:00,WS-FIN-032,10.20.32.32,ap.clerk02,GET,https://mail.najdbank.example/owa/,200,690,843088,Internal
+2026-12-03T11:16:11+03:00,WS-AUD-001,10.20.35.11,audit.officer01,GET,https://intranet.najdbank.example/home,200,360,187452,Internal
+2026-12-03T11:16:16+03:00,WS-CC-107,10.20.40.107,cc.agent07,GET,https://search.example/?q=sama+circular,200,482,720679,Search
+2026-12-03T11:17:49+03:00,WS-FIN-022,10.20.32.22,r.almutairi,GET,https://weather.example/riyadh,200,769,355074,News
+2026-12-03T11:19:30+03:00,WS-RSK-004,10.20.34.14,risk.analyst04,GET,https://updates.endpoint-av.example/defs/latest,200,863,35307,Software updates
+2026-12-03T11:20:44+03:00,WS-IT-007,10.20.5.17,m.alshehri,GET,https://mail.najdbank.example/owa/,200,420,505000,Internal
+2026-12-03T11:21:03+03:00,WS-AUD-001,10.20.35.11,audit.officer01,GET,https://cdn.office-suite.example/assets/app.js,200,448,751259,Business software
+2026-12-03T11:24:26+03:00,WS-FIN-032,10.20.32.32,ap.clerk02,GET,https://intranet.najdbank.example/home,200,763,80681,Internal
+2026-12-03T11:31:18+03:00,WS-FIN-022,10.20.32.22,r.almutairi,GET,https://najdbank-secure.example/sso/login?next=/payments/approve&user=ap.team,200,455,18420,Newly registered domain
+2026-12-03T11:31:52+03:00,WS-FIN-022,10.20.32.22,r.almutairi,GET,https://intranet.najdbank.example/report-phishing,200,390,9120,Internal
+2026-12-03T11:31:57+03:00,WS-IT-003,10.20.5.13,k.alharbi,GET,https://cdn.office-suite.example/assets/app.js,200,740,800153,Business software
+2026-12-03T11:38:18+03:00,BR27-PC-02,10.31.27.12,teller.027,GET,https://cdn.office-suite.example/assets/app.js,200,884,447364,Business software
+2026-12-03T11:39:12+03:00,WS-PROC-014,10.20.31.14,n.aldossari,GET,https://intranet.najdbank.example/home,200,336,42877,Internal
+2026-12-03T11:42:07+03:00,WS-PROC-014,10.20.31.14,n.aldossari,GET,https://najdbank-secure.example/sso/login?next=/payments/approve&user=procurement,200,461,18420,Newly registered domain
+2026-12-03T11:42:09+03:00,WS-PROC-014,10.20.31.14,n.aldossari,GET,https://najdbank-secure.example/sso/static/logo.png,200,380,22310,Newly registered domain
+2026-12-03T11:43:31+03:00,WS-PROC-014,10.20.31.14,n.aldossari,POST,https://najdbank-secure.example/sso/login,302,612,240,Newly registered domain
+2026-12-03T11:43:32+03:00,WS-PROC-014,10.20.31.14,n.aldossari,GET,https://mail.najdbank.example/owa/,200,402,310220,Internal
+2026-12-03T11:53:18+03:00,WS-FIN-031,10.20.32.31,ap.clerk01,GET,https://updates.endpoint-av.example/defs/latest,200,727,112057,Software updates
+2026-12-03T11:56:20+03:00,WS-AUD-001,10.20.35.11,audit.officer01,GET,https://intranet.najdbank.example/home,200,319,664500,Internal
+2026-12-03T11:57:43+03:00,WS-FIN-032,10.20.32.32,ap.clerk02,GET,https://mail.najdbank.example/owa/,200,602,364177,Internal
+2026-12-03T12:07:31+03:00,WS-HR-002,10.20.33.12,hr.officer02,GET,https://cdn.office-suite.example/assets/app.js,200,321,56969,Business software
+2026-12-03T12:11:29+03:00,WS-AUD-001,10.20.35.11,audit.officer01,GET,https://maps.example/route,200,673,647723,Travel
+2026-12-03T12:14:23+03:00,WS-AUD-001,10.20.35.11,audit.officer01,GET,https://weather.example/riyadh,200,886,320320,News
+2026-12-03T12:15:56+03:00,WS-CC-107,10.20.40.107,cc.agent07,GET,https://mail.najdbank.example/owa/,200,424,801806,Internal
+2026-12-03T12:17:11+03:00,PAYWS-01,10.20.60.11,s.alqahtani,GET,https://mail.najdbank.example/owa/,200,696,823520,Internal
+2026-12-03T12:20:02+03:00,WS-IT-009,10.20.5.19,it.ops03,GET,https://weather.example/riyadh,200,448,759159,News
+2026-12-03T12:21:46+03:00,BR09-PC-01,10.31.9.11,branch.mgr09,GET,https://maps.example/route,200,593,252492,Travel
+2026-12-03T12:22:53+03:00,BR27-PC-02,10.31.27.12,teller.027,GET,https://updates.endpoint-av.example/defs/latest,200,467,14299,Software updates
+2026-12-03T12:28:21+03:00,WS-TRS-001,10.20.61.11,treasury.dealer01,GET,https://weather.example/riyadh,200,811,840108,News
+2026-12-03T12:30:09+03:00,WS-PROC-014,10.20.31.14,n.aldossari,GET,https://updates.endpoint-av.example/defs/latest,200,349,194139,Software updates
+2026-12-03T12:44:18+03:00,WS-AUD-001,10.20.35.11,audit.officer01,GET,https://news-gulf.example/business,200,877,584454,News
+2026-12-03T12:46:56+03:00,PAYWS-01,10.20.60.11,s.alqahtani,GET,https://cdn.office-suite.example/assets/app.js,200,859,525670,Business software
+2026-12-03T12:53:40+03:00,WS-TRS-001,10.20.61.11,treasury.dealer01,GET,https://cdn.office-suite.example/assets/app.js,200,310,844360,Business software
+2026-12-03T12:56:33+03:00,WS-RSK-004,10.20.34.14,risk.analyst04,GET,https://cdn.office-suite.example/assets/app.js,200,623,891930,Business software
+2026-12-03T13:04:53+03:00,BR14-PC-03,10.31.14.20,teller.014,GET,https://mail.najdbank.example/owa/,200,775,196536,Internal
+2026-12-03T13:11:55+03:00,PAYWS-01,10.20.60.11,s.alqahtani,GET,https://intranet.najdbank.example/home,200,377,47625,Internal
+2026-12-03T13:13:42+03:00,PAYWS-01,10.20.60.11,s.alqahtani,GET,https://mail.najdbank.example/owa/,200,624,510991,Internal
+2026-12-03T13:35:38+03:00,WS-CC-107,10.20.40.107,cc.agent07,GET,https://search.example/?q=sama+circular,200,352,252530,Search
+2026-12-03T13:38:39+03:00,WS-IT-003,10.20.5.13,k.alharbi,GET,https://intranet.najdbank.example/home,200,459,670827,Internal
+2026-12-03T13:46:21+03:00,WS-CC-107,10.20.40.107,cc.agent07,GET,https://mail.najdbank.example/owa/,200,685,203993,Internal
+2026-12-03T13:49:06+03:00,WS-FIN-022,10.20.32.22,r.almutairi,GET,https://mail.najdbank.example/owa/,200,320,547134,Internal
+2026-12-03T13:51:36+03:00,WS-HR-002,10.20.33.12,hr.officer02,GET,https://hr-cloud.example/leave,200,480,756388,Business software
+2026-12-03T13:56:00+03:00,WS-TRS-001,10.20.61.11,treasury.dealer01,GET,https://intranet.najdbank.example/home,200,522,193741,Internal
+2026-12-03T14:01:35+03:00,WS-IT-007,10.20.5.17,m.alshehri,GET,https://mail.najdbank.example/owa/,200,848,111278,Internal
+2026-12-03T14:08:13+03:00,WS-PROC-014,10.20.31.14,n.aldossari,GET,https://weather.example/riyadh,200,323,43522,News
+2026-12-03T14:17:29+03:00,WS-FIN-022,10.20.32.22,r.almutairi,GET,https://weather.example/riyadh,200,495,739227,News
+2026-12-03T14:17:55+03:00,WS-FIN-031,10.20.32.31,ap.clerk01,GET,https://cdn.office-suite.example/assets/app.js,200,650,689589,Business software
+2026-12-03T14:18:22+03:00,WS-FIN-031,10.20.32.31,ap.clerk01,GET,https://news-gulf.example/business,200,622,519082,News
+2026-12-03T14:21:55+03:00,WS-CC-107,10.20.40.107,cc.agent07,GET,https://free-pdf-tools.example/download/invoice_scan.exe,403,402,0,Malware (blocked)
+2026-12-03T14:28:39+03:00,WS-IT-003,10.20.5.13,k.alharbi,GET,https://cdn.office-suite.example/assets/app.js,200,495,502654,Business software
+2026-12-03T14:35:57+03:00,WS-CC-112,10.20.40.112,cc.agent12,GET,https://updates.endpoint-av.example/defs/latest,200,879,540086,Software updates
+2026-12-03T14:36:17+03:00,BR09-PC-01,10.31.9.11,branch.mgr09,GET,https://search.example/?q=sama+circular,200,632,345427,Search
+2026-12-03T14:55:03+03:00,WS-PROC-014,10.20.31.14,n.aldossari,GET,https://cdn.office-suite.example/assets/app.js,200,418,602495,Business software
+2026-12-03T14:58:04+03:00,BR27-PC-02,10.31.27.12,teller.027,GET,https://hr-cloud.example/leave,200,458,597034,Business software
+2026-12-03T15:01:29+03:00,WS-FIN-022,10.20.32.22,r.almutairi,GET,https://news-gulf.example/business,200,540,536611,News
+2026-12-03T15:02:05+03:00,BR14-PC-03,10.31.14.20,teller.014,GET,https://cdn.office-suite.example/assets/app.js,200,599,46045,Business software
+2026-12-03T15:02:13+03:00,WS-CC-112,10.20.40.112,cc.agent12,GET,https://hr-cloud.example/leave,200,896,86393,Business software
+2026-12-03T15:06:59+03:00,WS-IT-003,10.20.5.13,k.alharbi,GET,https://maps.example/route,200,896,707150,Travel
+2026-12-03T15:10:08+03:00,PAYWS-01,10.20.60.11,s.alqahtani,GET,https://intranet.najdbank.example/home,200,415,97698,Internal
+2026-12-03T15:19:21+03:00,WS-RSK-004,10.20.34.14,risk.analyst04,GET,https://cdn.office-suite.example/assets/app.js,200,487,473529,Business software
+2026-12-03T15:26:09+03:00,WS-CC-107,10.20.40.107,cc.agent07,GET,https://weather.example/riyadh,200,615,662089,News
+2026-12-03T15:30:00+03:00,BR14-PC-03,10.31.14.20,teller.014,GET,https://hr-cloud.example/leave,200,566,252785,Business software
+2026-12-03T15:34:09+03:00,WS-PROC-014,10.20.31.14,n.aldossari,GET,https://hr-cloud.example/leave,200,647,8102,Business software
+2026-12-03T15:34:53+03:00,WS-CC-112,10.20.40.112,cc.agent12,GET,https://weather.example/riyadh,200,803,481132,News
+2026-12-03T15:35:31+03:00,BR09-PC-01,10.31.9.11,branch.mgr09,GET,https://cdn.office-suite.example/assets/app.js,200,629,792348,Business software
+2026-12-03T15:37:46+03:00,WS-IT-009,10.20.5.19,it.ops03,GET,https://news-gulf.example/business,200,886,820127,News
+2026-12-03T15:41:30+03:00,WS-FIN-022,10.20.32.22,r.almutairi,GET,https://intranet.najdbank.example/home,200,821,93749,Internal
+2026-12-03T15:47:04+03:00,BR09-PC-01,10.31.9.11,branch.mgr09,GET,https://search.example/?q=sama+circular,200,882,471203,Search
+2026-12-03T15:53:51+03:00,WS-TRS-001,10.20.61.11,treasury.dealer01,GET,https://cdn.office-suite.example/assets/app.js,200,489,738526,Business software
+2026-12-03T15:55:05+03:00,PAYWS-01,10.20.60.11,s.alqahtani,GET,https://cdn.office-suite.example/assets/app.js,200,875,714996,Business software
+2026-12-04T02:00:07+03:00,BKP01,10.20.8.30,svc-backup,PUT,https://backup.cloud-vault.example/najd/nightly,200,2117046593,512,Cloud backup (approved)
+2026-12-04T08:05:45+03:00,PAYWS-01,10.20.60.11,s.alqahtani,GET,https://mail.najdbank.example/owa/,200,507,377131,Internal
+2026-12-04T08:10:29+03:00,PAYWS-01,10.20.60.11,s.alqahtani,GET,https://search.example/?q=sama+circular,200,492,337129,Search
+2026-12-04T08:29:30+03:00,PAYWS-01,10.20.60.11,s.alqahtani,GET,https://updates.endpoint-av.example/defs/latest,200,812,190717,Software updates
+2026-12-04T08:57:45+03:00,PAYWS-01,10.20.60.11,s.alqahtani,GET,https://intranet.najdbank.example/home,200,878,18485,Internal
+2026-12-04T10:22:00+03:00,PAYWS-01,10.20.60.11,s.alqahtani,GET,https://cdn.office-suite.example/assets/app.js,200,395,81395,Business software
+2026-12-04T10:56:49+03:00,PAYWS-01,10.20.60.11,s.alqahtani,GET,https://updates.endpoint-av.example/defs/latest,200,550,158431,Software updates
+2026-12-04T13:57:34+03:00,PAYWS-01,10.20.60.11,s.alqahtani,GET,https://cdn.office-suite.example/assets/app.js,200,435,196748,Business software
+2026-12-04T15:01:05+03:00,PAYWS-01,10.20.60.11,s.alqahtani,GET,https://updates.endpoint-av.example/defs/latest,200,537,261569,Software updates
+2026-12-04T15:34:52+03:00,PAYWS-01,10.20.60.11,s.alqahtani,GET,https://news-gulf.example/business,200,813,305488,News
+2026-12-05T02:00:07+03:00,BKP01,10.20.8.30,svc-backup,PUT,https://backup.cloud-vault.example/najd/nightly,200,2100280371,512,Cloud backup (approved)
+2026-12-05T02:28:10+03:00,PAYWS-02,10.20.60.12,svc-payreport,POST,https://files.transfer-now.example/upload,200,48311204,310,File sharing
+2026-12-05T11:23:48+03:00,PAYWS-01,10.20.60.11,s.alqahtani,GET,https://mail.najdbank.example/owa/,200,383,349852,Internal
+2026-12-05T11:23:52+03:00,PAYWS-01,10.20.60.11,s.alqahtani,GET,https://intranet.najdbank.example/home,200,643,102346,Internal
+2026-12-05T11:33:10+03:00,PAYWS-01,10.20.60.11,s.alqahtani,GET,https://updates.endpoint-av.example/defs/latest,200,635,384393,Software updates
+2026-12-05T11:36:08+03:00,PAYWS-01,10.20.60.11,s.alqahtani,GET,https://hr-cloud.example/leave,200,898,201735,Business software
+2026-12-05T12:28:59+03:00,PAYWS-01,10.20.60.11,s.alqahtani,GET,https://updates.endpoint-av.example/defs/latest,200,475,119703,Software updates
+2026-12-05T12:52:44+03:00,PAYWS-01,10.20.60.11,s.alqahtani,GET,https://weather.example/riyadh,200,590,9192,News
+2026-12-05T14:56:01+03:00,PAYWS-01,10.20.60.11,s.alqahtani,GET,https://search.example/?q=sama+circular,200,761,281674,Search
+2026-12-05T15:16:02+03:00,PAYWS-01,10.20.60.11,s.alqahtani,GET,https://weather.example/riyadh,200,526,354844,News
+2026-12-05T15:17:11+03:00,PAYWS-01,10.20.60.11,s.alqahtani,GET,https://cdn.office-suite.example/assets/app.js,200,829,338192,Business software
+2026-12-06T02:00:07+03:00,BKP01,10.20.8.30,svc-backup,PUT,https://backup.cloud-vault.example/najd/nightly,200,2184315929,512,Cloud backup (approved)

@@ -1,0 +1,46 @@
+LAB 2 - HUNT IN THE LOGS, BUILD THE TIMELINE        Pairs, 35 minutes
+Files (open each in Excel or Google Sheets, turn on Filter):
+  lab2-signin-logs.csv        M365, Active Directory, VPN and vendor portal sign-ins
+  lab2-proxy-logs.csv         every website the bank's PCs opened
+  lab2-api-gateway-logs.csv   every call to the Instant Transfer API
+  lab2-payments-audit.csv     the payment hub and the vendor portal: who did what
+All four cover Thursday 3 December 00:00 to Sunday 6 December 08:00. Times are Riyadh (UTC+3).
+
+YOU START WITH THREE FACTS FROM LAB 1
+  user       n.aldossari
+  address    203.0.113.77   (outside)  and  10.99.8.23  (inside, VPN)
+  domain     najdbank-secure.example
+
+HOW TO HUNT
+1. Filter one file on one fact. Read every row that comes back.
+2. Each row gives you a new fact: a new user, a new host, a new address. Write it down.
+3. Filter on the new fact. Repeat. This is called pivoting.
+4. Put every event that matters on the timeline, in time order.
+
+THE TIMELINE (aim for 12 to 16 rows)
+ #  | Date and time     | What happened (plain words)          | Which log   | ATT&CK technique
+ 1  | Thu 3 Dec 11:20   | Phishing email reaches procurement   | (Day 1)     | T1566.002 Spearphishing link
+ 2  |                   |                                      |             |
+ 3  |                   |                                      |             |
+ ...
+
+ATT&CK TECHNIQUES YOU MAY NEED (attack.mitre.org)
+  T1566.002  Phishing: spearphishing link        T1078  Valid accounts
+  T1621      MFA request generation (fatigue)    T1098.005  Device registration
+  T1564.008  Hide artifacts: email rules         T1133  External remote services (VPN)
+  T1110.003  Brute force: password spraying      T1136  Create account
+  T1098      Account manipulation                T1021.001  Remote desktop
+  T1190      Exploit public-facing application   T1657  Financial theft
+  T1567      Exfiltration over web service       T1565  Data manipulation
+
+SIX QUESTIONS YOUR TIMELINE MUST ANSWER
+1. Two people opened the fake page. What did each of them do next?
+2. How did the attacker get past MFA, and how did they make sure they never had to again?
+3. How did they get from a procurement account to an account that can create payments?
+4. What is waiting in the payment hub, for how much, and what stopped it so far?
+5. One system moved money and has NO rows in the payments audit file. Which one?
+   How many transfers did the attacker make there, and can you tell how much money left?
+6. What left the bank that was not money?
+
+THEN ONE LINE FOR THE CISO
+"At [time] on [day], an attacker ... As of now, ... We do not yet know ..."

@@ -1,0 +1,53 @@
+timestamp,system,action,actor,source_ip,object,amount_sar,detail,status
+2026-12-03T08:04:22+03:00,VENDOR-PORTAL,invoice-uploaded,vendor:V-00317,198.51.100.168,V-00317,,Vendor self-service,OK
+2026-12-03T08:25:57+03:00,VENDOR-PORTAL,vendor-login,vendor:V-00044,198.51.100.161,V-00044,,Vendor self-service,OK
+2026-12-03T09:16:49+03:00,VENDOR-PORTAL,vendor-login,vendor:V-00044,198.51.100.166,V-00044,,Vendor self-service,OK
+2026-12-03T09:31:10+03:00,VENDOR-PORTAL,invoice-approved,n.aldossari,10.20.31.14,V-00317 INV-GP-2291,18400.00,PO-55087,OK
+2026-12-03T10:04:10+03:00,PAYMENT-HUB,payment-created,ap.clerk02,10.20.32.32,PAY-2026-120487,186300.00,To existing beneficiary V-00317 Gulf Print & Packaging,Pending second approval
+2026-12-03T10:12:30+03:00,PAYMENT-HUB,beneficiary-created,ap.clerk02,10.20.32.32,BEN-7781 V-00290 courier vendor,,"New vendor, ticket CR-3310, callback done by r.almutairi",Active after approval
+2026-12-03T10:13:40+03:00,PAYMENT-HUB,payment-approved,r.almutairi,10.20.32.22,PAY-2026-120487,186300.00,Second approval (four-eyes),Released
+2026-12-03T10:25:02+03:00,PAYMENT-HUB,beneficiary-approved,r.almutairi,10.20.32.22,BEN-7781 V-00290 courier vendor,,Ticket CR-3310,Active
+2026-12-03T10:29:05+03:00,VENDOR-PORTAL,invoice-uploaded,vendor:V-00188,198.51.100.178,V-00188,,Vendor self-service,OK
+2026-12-03T10:30:10+03:00,PAYMENT-HUB,payment-created,ap.clerk02,10.20.32.32,PAY-2026-120489,204100.00,To existing beneficiary V-00102 Al Rawabi Facilities Management,Pending second approval
+2026-12-03T10:34:40+03:00,PAYMENT-HUB,payment-approved,r.almutairi,10.20.32.22,PAY-2026-120489,204100.00,Second approval (four-eyes),Released
+2026-12-03T10:42:10+03:00,PAYMENT-HUB,payment-created,ap.clerk02,10.20.32.32,PAY-2026-120490,286300.00,To existing beneficiary V-00044 office supplies vendor,Pending second approval
+2026-12-03T10:50:40+03:00,PAYMENT-HUB,payment-approved,r.almutairi,10.20.32.22,PAY-2026-120490,286300.00,Second approval (four-eyes),Released
+2026-12-03T11:03:21+03:00,VENDOR-PORTAL,invoice-uploaded,vendor:V-00044,198.51.100.106,V-00044,,Vendor self-service,OK
+2026-12-03T11:17:10+03:00,PAYMENT-HUB,payment-created,ap.clerk01,10.20.32.31,PAY-2026-120481,373800.00,To existing beneficiary V-00317 Gulf Print & Packaging,Pending second approval
+2026-12-03T11:24:40+03:00,PAYMENT-HUB,payment-approved,r.almutairi,10.20.32.22,PAY-2026-120481,373800.00,Second approval (four-eyes),Released
+2026-12-03T11:37:10+03:00,PAYMENT-HUB,payment-created,ap.clerk02,10.20.32.32,PAY-2026-120484,174200.00,To existing beneficiary V-00231 ATM maintenance vendor,Pending second approval
+2026-12-03T11:40:10+03:00,PAYMENT-HUB,payment-created,ap.clerk02,10.20.32.32,PAY-2026-120486,215500.00,To existing beneficiary V-00290 courier vendor,Pending second approval
+2026-12-03T11:40:40+03:00,PAYMENT-HUB,payment-approved,r.almutairi,10.20.32.22,PAY-2026-120484,174200.00,Second approval (four-eyes),Released
+2026-12-03T11:46:40+03:00,PAYMENT-HUB,payment-approved,r.almutairi,10.20.32.22,PAY-2026-120486,215500.00,Second approval (four-eyes),Released
+2026-12-03T12:16:10+03:00,PAYMENT-HUB,payment-created,ap.clerk01,10.20.32.31,PAY-2026-120492,139100.00,To existing beneficiary V-00317 Gulf Print & Packaging,Pending second approval
+2026-12-03T12:22:34+03:00,VENDOR-PORTAL,invoice-viewed,vendor:V-00044,198.51.100.107,V-00044,,Vendor self-service,OK
+2026-12-03T12:25:10+03:00,PAYMENT-HUB,payment-created,ap.clerk01,10.20.32.31,PAY-2026-120483,359400.00,To existing beneficiary V-00290 courier vendor,Pending second approval
+2026-12-03T12:25:40+03:00,PAYMENT-HUB,payment-approved,r.almutairi,10.20.32.22,PAY-2026-120492,139100.00,Second approval (four-eyes),Released
+2026-12-03T12:29:40+03:00,PAYMENT-HUB,payment-approved,r.almutairi,10.20.32.22,PAY-2026-120483,359400.00,Second approval (four-eyes),Released
+2026-12-03T12:33:05+03:00,VENDOR-PORTAL,vendor-record-viewed,n.aldossari,203.0.113.77,V-00317 Gulf Print & Packaging,,Bank details and open purchase orders viewed,OK
+2026-12-03T12:33:11+03:00,VENDOR-PORTAL,invoice-viewed,vendor:V-00231,198.51.100.128,V-00231,,Vendor self-service,OK
+2026-12-03T12:40:15+03:00,VENDOR-PORTAL,bank-details-changed,n.aldossari,203.0.113.77,V-00317 Gulf Print & Packaging,,"IBAN changed from SA..1190 (bank A) to SA..7519 (bank B). No callback, no second check",Saved
+2026-12-03T12:45:10+03:00,PAYMENT-HUB,payment-created,ap.clerk01,10.20.32.31,PAY-2026-120485,248900.00,To existing beneficiary V-00231 ATM maintenance vendor,Pending second approval
+2026-12-03T12:51:40+03:00,PAYMENT-HUB,payment-approved,r.almutairi,10.20.32.22,PAY-2026-120485,248900.00,Second approval (four-eyes),Released
+2026-12-03T13:15:10+03:00,PAYMENT-HUB,payment-created,ap.clerk02,10.20.32.32,PAY-2026-120491,86600.00,To existing beneficiary V-00231 ATM maintenance vendor,Pending second approval
+2026-12-03T13:21:40+03:00,PAYMENT-HUB,payment-approved,r.almutairi,10.20.32.22,PAY-2026-120491,86600.00,Second approval (four-eyes),Released
+2026-12-03T13:48:10+03:00,PAYMENT-HUB,payment-created,ap.clerk02,10.20.32.32,PAY-2026-120488,35100.00,To existing beneficiary V-00317 Gulf Print & Packaging,Pending second approval
+2026-12-03T13:56:40+03:00,PAYMENT-HUB,payment-approved,r.almutairi,10.20.32.22,PAY-2026-120488,35100.00,Second approval (four-eyes),Released
+2026-12-03T14:22:10+03:00,PAYMENT-HUB,payment-created,ap.clerk01,10.20.32.31,PAY-2026-120482,159800.00,To existing beneficiary V-00290 courier vendor,Pending second approval
+2026-12-03T14:25:24+03:00,VENDOR-PORTAL,vendor-login,vendor:V-00290,198.51.100.141,V-00290,,Vendor self-service,OK
+2026-12-03T14:27:40+03:00,PAYMENT-HUB,payment-approved,r.almutairi,10.20.32.22,PAY-2026-120482,159800.00,Second approval (four-eyes),Released
+2026-12-03T16:18:26+03:00,VENDOR-PORTAL,invoice-viewed,vendor:V-00317,198.51.100.171,V-00317,,Vendor self-service,OK
+2026-12-03T16:20:29+03:00,VENDOR-PORTAL,invoice-uploaded,vendor:V-00044,198.51.100.154,V-00044,,Vendor self-service,OK
+2026-12-04T09:15:22+03:00,PAYMENT-HUB,swift-payment-released,s.alqahtani,10.20.60.11,SWF-2026-44746,8013000.00,"Treasury settlement prepared Thursday, weekend release",Released
+2026-12-04T10:00:05+03:00,PAYMENT-HUB,swift-payment-released,s.alqahtani,10.20.60.11,SWF-2026-44675,7013000.00,"Treasury settlement prepared Thursday, weekend release",Released
+2026-12-04T12:25:43+03:00,PAYMENT-HUB,swift-payment-released,s.alqahtani,10.20.60.11,SWF-2026-44556,7440000.00,"Treasury settlement prepared Thursday, weekend release",Released
+2026-12-04T13:19:02+03:00,PAYMENT-HUB,swift-payment-released,s.alqahtani,10.20.60.11,SWF-2026-44620,1944000.00,"Treasury settlement prepared Thursday, weekend release",Released
+2026-12-05T01:25:40+03:00,PAYMENT-HUB,beneficiary-created,svc-payreport,10.20.60.12,BEN-7790 Gulf Print & Packaging Trading Est.,,"IBAN SA..7519 (bank B), no ticket, source host PAYWS-02",Active (weekend auto-approve)
+2026-12-05T01:31:12+03:00,PAYMENT-HUB,payment-created,svc-payreport,10.20.60.12,PAY-2026-120533,4800000.00,"To BEN-7790, reference ""PO-55120 settlement"", rail sarie",Pending second approval
+2026-12-05T01:33:02+03:00,PAYMENT-HUB,payment-approve-attempt,svc-payreport,10.20.60.12,PAY-2026-120533,4800000.00,Maker cannot approve own payment (four-eyes),Denied
+2026-12-05T01:37:20+03:00,PAYMENT-HUB,login-failed,s.alqahtani,10.20.60.12,PAY-HUB,,"Third bad password from PAYWS-02, account locked 30 min",Denied
+2026-12-05T02:21:44+03:00,PAYMENT-HUB,report-exported,svc-payreport,10.20.60.12,"Supplier master with IBANs (1,912 suppliers)",,"Export to file supplier_master.xlsx, 48 MB",OK
+2026-12-05T10:02:42+03:00,PAYMENT-HUB,swift-payment-released,s.alqahtani,10.20.60.11,SWF-2026-44665,2972000.00,"Treasury settlement prepared Thursday, weekend release",Released
+2026-12-05T11:55:52+03:00,PAYMENT-HUB,swift-payment-released,s.alqahtani,10.20.60.11,SWF-2026-44018,7677000.00,"Treasury settlement prepared Thursday, weekend release",Released
+2026-12-05T12:33:22+03:00,PAYMENT-HUB,swift-payment-released,s.alqahtani,10.20.60.11,SWF-2026-44503,8852000.00,"Treasury settlement prepared Thursday, weekend release",Released
+2026-12-05T13:32:58+03:00,PAYMENT-HUB,swift-payment-released,s.alqahtani,10.20.60.11,SWF-2026-44234,1069000.00,"Treasury settlement prepared Thursday, weekend release",Released
