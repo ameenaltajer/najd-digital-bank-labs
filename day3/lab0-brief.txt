@@ -1,0 +1,43 @@
+NAJD DIGITAL BANK · DAY 3 BRIEFING
+The rebuild: clean and solid architecture
+
+Najd Digital Bank is fictional. Every name, address and domain in these files is synthetic.
+
+WHERE WE ARE
+Yesterday you ran the breach. The attacker never exploited a single network device.
+They walked: from a VPN session straight to a payments PC, from a payments PC
+straight to the internet, from the internet straight into the transfer API.
+
+On Monday the board approved a rebuild program called "Najd 2.0". You are the
+architecture team. The board meets on Thursday and wants a design it can trust.
+
+TODAY: FIVE REVIEWS
+1. Zones              Where does every system belong, and what may sit next to what?
+2. Traffic control    The firewall rules, and nine change requests waiting for a decision.
+3. DNS and the edge   The public DNS zone, the resolver logs, and a salary-day crisis.
+4. Cloud and zero trust   The cloud posture of the Transfer API vendor. Go live or not?
+5. Architecture review board   The Chief Architect presents Najd 2.0. You grill it.
+
+HOW EACH REVIEW WORKS
+- First, on your own: read the file and form your own view (5 to 15 minutes).
+- Then, as a group: defend it, challenge others, and agree one answer together.
+- Every challenge needs a fix. Every fix needs an owner.
+
+FILES
+lab1-components.txt              Lab 1: 20 components, 11 zones, the zone court
+lab2-firewall-rules.csv          Lab 2: the current ruleset, 25 rules
+lab2-change-requests.txt         Lab 2: nine change requests for the change board
+lab3-zone-file.txt               Lab 3: the public DNS zone and the provider settings
+lab3-dns-query-log.csv           Lab 3: one day of the internal resolver log
+lab3-firewall-dns.csv            Lab 3: DNS traffic that did NOT go through the resolvers
+lab3-war-room.txt                Lab 3: the salary-day war room
+lab3-edge-options.csv            Lab 3: what you can buy, and what it costs
+lab4-cloud-posture.csv           Lab 4: the posture export for the Transfer API cloud account
+lab4-vendor-pitch.txt            Lab 4: what the vendor says about itself
+lab4-grill-roles.txt             Lab 4: the panel roles
+lab5-review-sheet.txt            Lab 5: your flaw sheet and the review board roles
+lab5-najd-2.0-architecture.png   Lab 5: the design under review
+
+ONE RULE
+These files are synthetic, so you may paste them into an AI tool.
+Never do that with real bank data, real configurations or real logs.

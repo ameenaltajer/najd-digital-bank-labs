@@ -1,0 +1,36 @@
+LAB 5 · ARCHITECTURE REVIEW BOARD
+Najd Digital Bank (fictional) · Najd 2.0 target architecture, version 2.0
+
+The Chief Architect has drawn the bank the board will pay for.
+Open lab5-najd-2.0-architecture.png (it is also on the screen).
+
+PART A · ON YOUR OWN (5 minutes)
+Find the flaws. There are at least seven.
+For each flaw write one line:
+Flaw | What yesterday's attacker could do with it | The fix
+
+PART B · THE REVIEW BOARD (18 minutes, whole class)
+The trainer plays the Chief Architect and defends the design.
+
+THE BOARD
+01 CISO (chair)          Keeps time. Gives the verdict.
+02 Security architect    Zones and what may talk to what.
+03 Network engineer      Links, load balancers, single points of failure.
+04 Cloud architect       The Transfer API and how it reaches core banking.
+05 Payments owner        The payments zone and the people who work in it.
+06 Operations            Backups, recovery, who can log in to admin tools.
+07 SOC lead              What the SIEM can and cannot see.
+08 Risk                  Which flaw would hurt the bank most?
+09 Compliance            What would the regulator ask about this design?
+
+RULES
+1. Every board member raises at least one challenge from their role.
+2. Every challenge must come with a fix. "This is bad" is not a challenge.
+3. The Chief Architect answers each one. The board decides: accepted or not.
+4. THE REPLAY: walk yesterday's attack through Najd 2.0, step by step.
+   Phishing, MFA fatigue, VPN, the password spray, the payments PC,
+   the transfer API, the upload. At which step does Najd 2.0 stop it?
+
+THE VERDICT
+APPROVE · APPROVE WITH CONDITIONS · REJECT
+Plus the top five conditions, each with an owner.

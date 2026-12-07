@@ -1,0 +1,26 @@
+rule,source_zone,source,destination_zone,destination,service,action,logging,hits_90_days,owner,last_review,comment
+R01,Internet,any,Edge DMZ,WAF-VIP 203.0.113.20,tcp/443,allow,yes,48210334,Digital Channels,2026-09-14,Internet banking and mobile app
+R02,Internet,any,Edge DMZ,VPN-GW 203.0.113.30,tcp/443 udp/443,allow,yes,912442,IT Infrastructure,2026-09-14,Remote access VPN
+R03,Internet,any,Edge DMZ,MAIL-GW 203.0.113.25,tcp/25,allow,yes,2290115,IT Infrastructure,2026-09-14,Inbound email
+R04,Internet,any,Management,JUMP-01 203.0.113.44,tcp/3389,allow,no,18233,IT Operations,2025-01-20,Vendor support access
+R05,Edge DMZ,WAF-01 WAF-02,Application,IB-APP-01..04,tcp/8443,allow,yes,47998120,Digital Channels,2026-09-14,WAF to internet banking app
+R06,Edge DMZ,WEB-01..04,Data,CORE-DB 10.20.50.10,tcp/1521,allow,no,3302118,Digital Channels,2024-06-02,Faster balance lookups
+R07,Remote access,VPN-POOL 10.99.0.0/16,Payments,any,any,allow,no,2114,Payments,2021-04-11,Treasury remote work during COVID
+R08,Payments,PAYWS-01 PAYWS-02,Internet,any,tcp/443,allow,no,40551,Payments,2023-02-27,Bank portal uploads
+R09,Corporate,any,Edge DMZ,PROXY-01 10.20.10.80,tcp/8080,allow,yes,61203990,IT Infrastructure,2026-09-14,Staff web browsing through the proxy
+R10,Edge DMZ,PROXY-01,Internet,any,tcp/80 tcp/443,allow,yes,61188201,IT Infrastructure,2026-09-14,Proxy out to the internet
+R11,Corporate,any,Application,IB-APP-01..04,tcp/8443,allow,yes,220114,Digital Channels,2026-09-14,Staff testing internet banking
+R12,Corporate,any,Internet,any,udp/53 tcp/53,allow,no,388190,IT Infrastructure,2024-11-03,Some laptops use public DNS
+R13,Identity,DNS-RES-01 DNS-RES-02,Internet,any,udp/53 tcp/53,allow,yes,9120448,IT Infrastructure,2026-09-14,Resolvers forward to the internet
+R14,Management,PAM-01,any,any,tcp/22 tcp/3389 tcp/443,allow,yes,40211,IT Operations,2026-09-14,Admin sessions through the PAM vault
+R15,Corporate,any,any,any,tcp/22,allow,no,90447,IT Operations,2025-05-18,Developers
+R16,Corporate,any,Backup,BKP-01 10.20.80.5,tcp/445,allow,yes,12390,IT Operations,2024-08-09,Users restore their own files
+R17,Partner,198.51.100.0/24,Application,TRANSFER-API admin 10.20.40.30,tcp/9443,allow,no,6120,Digital Channels,2025-10-01,Qimma Pay operations team
+R18,any,any,Security ops,SIEM-COL-01,udp/514 tcp/6514,allow,yes,880120334,Security,2026-09-14,Log collection
+R19,Corporate,HR-PC-12,Data,HR-DB 10.20.50.40,tcp/1433,allow,yes,0,(employee left the bank 2025-02),2023-11-05,HR report project
+R20,any,any,any,any,icmp,allow,no,5512094,IT Operations,2024-02-14,Monitoring
+R21,any,any,any,any,any,allow,no,1204118,IT Infrastructure (owner left the bank),2024-03-10,TEMP: data center migration. Remove after cutover
+R22,Corporate,any,Payments,SWIFT-01,any,deny,yes,0,Payments,2026-09-14,Block staff from SWIFT
+R23,Corporate,any,Management,any,any,deny,yes,0,IT Operations,2026-09-14,Block staff from admin systems
+R24,Internet,any,any,any,any,deny,yes,0,IT Infrastructure,2026-09-14,Block the internet
+R25,any,any,any,any,any,deny,yes,0,IT Infrastructure,2026-09-14,Default deny

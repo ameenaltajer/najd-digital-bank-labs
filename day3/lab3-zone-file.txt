@@ -1,0 +1,62 @@
+LAB 3 · THE PUBLIC DNS ZONE FOR najdbank.example
+Najd Digital Bank (fictional). Exported Monday 7 December 2026.
+
+------------------------------------------------------------------
+PART 1 · THE ZONE (as served to the whole internet)
+------------------------------------------------------------------
+$ORIGIN najdbank.example.
+$TTL 3600
+@            IN SOA   ns1.dnshost.example. hostmaster.najdbank.example. (
+                      2026120701 7200 900 1209600 300 )
+@            IN NS    ns1.dnshost.example.
+@            IN NS    ns2.dnshost.example.
+
+@            IN A     203.0.113.20
+www          IN CNAME najdbank.cdn-edge.example.
+api          IN A     203.0.113.21
+vpn          IN A     203.0.113.30
+mail         IN A     203.0.113.25
+@            IN MX    10 mail.najdbank.example.
+
+@            IN TXT   "v=spf1 ip4:203.0.113.25 include:bulkmail.example +all"
+_dmarc       IN TXT   "v=DMARC1; p=none; rua=mailto:dmarc@najdbank.example"
+
+promo        IN CNAME najd-ramadan-2025.webapps-host.example.
+legacy-t24   IN A     10.20.40.15
+payhub-test  IN A     10.20.60.15
+old-ib       IN A     198.51.100.77
+dev-api      IN A     203.0.113.60
+careers      IN CNAME najdbank.jobs-portal.example.
+
+------------------------------------------------------------------
+PART 2 · NOTES FROM THE IT TEAM
+------------------------------------------------------------------
+- promo: the Ramadan 2025 campaign site. The web app was deleted in May 2025.
+- old-ib: the old internet banking server. The hosting contract ended in 2024
+  and the address went back to the hosting provider.
+- dev-api: the developers' test copy of the Transfer API. Reachable from anywhere
+  "so the vendor can test".
+- legacy-t24, payhub-test: added in 2023 "so VPN users could find them".
+
+------------------------------------------------------------------
+PART 3 · PROVIDER AND REGISTRAR SETTINGS
+------------------------------------------------------------------
+DNS hosting provider      dnshost.example (both name servers, same provider, same city)
+Zone transfer (AXFR)      allowed to: any
+DNSSEC                    not enabled
+CAA record                none
+Registrar                 registrar.example
+Registrar login           shared account "najd-it", password only, no MFA
+Registrar lock            off
+Domain expiry             14 January 2027, auto-renew off
+Contact email             it-admin@najdbank.example (mailbox of an employee who left)
+
+------------------------------------------------------------------
+YOUR TASK (on your own, 12 minutes)
+------------------------------------------------------------------
+1. List every record or setting that worries you. For each: what could an
+   attacker do with it, and what is the fix?
+2. Then open lab3-dns-query-log.csv and lab3-firewall-dns.csv.
+   Find at least three machines behaving strangely, and say what each one is doing.
+   Hints: look at how long the names are, how many queries a machine sends,
+   how many answers come back as NXDOMAIN, and what time of day it is.

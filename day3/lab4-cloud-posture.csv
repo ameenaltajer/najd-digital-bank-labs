@@ -1,0 +1,26 @@
+id,resource,service,setting,current_value,environment,region,last_changed,note
+P01,itapi-statements-prod,Object storage,Public read access,enabled,production,me-central (KSA),2026-10-02,Holds monthly customer transfer statements (PDF)
+P02,sg-itapi-admin,Network security group,Inbound tcp/22 (SSH) from,0.0.0.0/0,production,me-central (KSA),2026-09-18,"""Temporary, for vendor support"""
+P03,itapi-app-role,Identity (IAM),Policy attached,"Action: *  Resource: *",production,global,2026-08-30,Role used by the API containers
+P04,account itapi-prod,Audit logging,Activity log (every API call to the cloud),disabled,production,me-central (KSA),2026-07-11,"""Turned off to save cost"""
+P05,itapi-db,Managed database,Publicly accessible,yes,production,me-central (KSA),2026-09-02,Customer accounts and transfer history
+P06,itapi-db,Managed database,Encryption at rest,off,production,me-central (KSA),2026-09-02,
+P07,itapi-api container,Containers,Database password,stored as plain text environment variable,production,me-central (KSA),2026-10-20,Same password in the image on the public registry
+P08,itapi-db backups,Backup,Copy region,eu-west (outside the Kingdom),production,eu-west,2026-09-02,"""Cheaper storage"""
+P09,account itapi-prod,Root account,MFA,off,production,global,2026-06-01,Root access keys exist. Last used 3 days ago
+P10,itapi-gateway,API gateway,Web application firewall attached,no,production,me-central (KSA),2026-09-02,
+P11,itapi-gateway,API gateway,Rate limiting,off,production,me-central (KSA),2026-09-02,
+P12,itapi-lb,Load balancer,TLS versions accepted,TLS 1.0 / 1.1 / 1.2,production,me-central (KSA),2026-09-02,
+P13,itapi encryption key,Key management,Key owner and rotation,vendor only · rotation off,production,me-central (KSA),2026-06-01,Najd Digital Bank has no access to the key
+P14,itapi-api instances,Compute,Instance metadata service,version 1 (no token required),production,me-central (KSA),2026-09-02,
+P15,vpc-itapi,Network,Flow logs,off,production,me-central (KSA),2026-07-11,
+P16,itapi-core-link,Network,Connection to Najd core banking,over the internet · IP allowlist,production,me-central (KSA),2026-09-02,No private link
+P17,itapi-db-snap-2026-10,Database snapshot,Shared with,all accounts (public),production,me-central (KSA),2026-10-15,"""Shared for a migration test"""
+P18,itapi-api:latest,Container image,Last vulnerability scan,never · 14 critical findings on first scan today,production,me-central (KSA),2026-10-20,Pulled from a public registry
+P19,account itapi-prod,Account structure,Dev and test in the same account and network,yes,production,me-central (KSA),2026-06-01,Developers have production access
+P20,IAM users,Identity (IAM),Access keys older than 400 days,4 · one belongs to a contractor who left,production,global,2025-09-30,
+P21,IAM users,Identity (IAM),Console MFA,6 of 11 users,production,global,2026-06-01,
+P22,Central logs,Logging,Retention,7 days,production,me-central (KSA),2026-07-11,
+P23,itapi-lb,Load balancer,Health checks and auto scaling,on,production,me-central (KSA),2026-09-02,
+P24,itapi-db,Managed database,Automated daily backups,on · 30 days,production,me-central (KSA),2026-09-02,
+P25,itapi-gateway,API gateway,TLS to customers,valid certificate · HTTPS only,production,me-central (KSA),2026-09-02,

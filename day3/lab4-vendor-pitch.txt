@@ -1,0 +1,26 @@
+LAB 4 · WHAT THE VENDOR SAYS
+Qimma Pay (fictional) · Instant Transfer API, hosted in the cloud for Najd Digital Bank
+Read out by Qimma Pay's CTO at the start of the panel.
+
+"Thank you for having us. Najd's customers have waited long enough, and the
+Head of Digital tells me the launch is this Thursday. We are ready.
+
+  1. Our platform is fully SAMA compliant.
+  2. Customer data never leaves the Kingdom. We run in the in-Kingdom region.
+  3. We use bank-grade encryption everywhere.
+  4. We are SOC 2 Type II certified.
+  5. We monitor the platform 24 hours a day, 7 days a week.
+  6. Our architecture is zero trust by design.
+  7. Your security team has our full cooperation. Any issue raised after launch
+     we will fix in the next release.
+
+The posture report your team ran is mostly noise from a tool that does not
+understand our platform. Every finding is low risk."
+
+FACTS THE PANEL MAY ASK FOR (the trainer, as the CTO, will answer if asked)
+- The SOC 2 report is dated October 2024. Its scope is the vendor's payroll
+  product, not the Transfer API.
+- The next release is planned for March 2027.
+- The contract has no clause on breach notification times, audit rights, or
+  where backups may be stored.
+- The vendor has 14 engineers. Three have production access from their laptops.

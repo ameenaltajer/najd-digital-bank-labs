@@ -1,0 +1,38 @@
+LAB 3 · PART B · THE SALARY-DAY WAR ROOM
+Najd Digital Bank (fictional)
+
+It is the 27th of the month, salary day. Every customer opens the app before 10:00.
+
+FORM THREE TEAMS OF THREE
+Team A: Network and edge    Team B: DNS and domains    Team C: Customers and business
+
+ROUND 1 · 09:00
+Internet banking and the app crawl, then stop. A flood of 40 Gbps is hitting
+203.0.113.20 and 203.0.113.21. The CDN protects www only. api is not behind it.
+The bank's internet link is 10 Gbps.
+
+ROUND 2 · 09:20
+Customers post screenshots: najdbank.example opens a perfect copy of the login page,
+with a valid certificate. At 09:12 someone logged in to the registrar account from
+abroad (password only) and changed the name servers.
+
+ROUND 3 · 09:35
+promo.najdbank.example now shows "Salary bonus: confirm your card to receive SAR 500".
+Someone created a web app called najd-ramadan-2025 at the hosting provider.
+
+WHAT EACH TEAM DOES (8 minutes)
+Pick the three changes from lab3-edge-options.csv that would have made today
+survivable. You have a budget of 10 points for the WHOLE BANK, not per team.
+Prepare a 60-second pitch for your three.
+
+THE NEGOTIATION (15 minutes, whole class)
+1. Each team pitches its three changes. 60 seconds each.
+2. The class has ONE budget of 10 points. Agree on one plan.
+3. Any team may veto one item once, but must name a cheaper item that covers
+   the same risk.
+4. Write the final plan: option, points, owner, why it beats the option it replaced.
+
+QUESTIONS TO SETTLE
+- Does a bigger internet link stop a DDoS?
+- Which of the three rounds could have been prevented for one point or less?
+- Which change protects the customers, not just the servers?

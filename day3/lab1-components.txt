@@ -1,0 +1,58 @@
+LAB 1 · PLACE THE BANK
+Najd Digital Bank (fictional) · Najd 2.0 rebuild
+
+PART A · ON YOUR OWN (12 minutes)
+Put each of the 20 components into ONE of the 11 zones below.
+For each one write a short reason: who must reach it, and what it holds.
+Mark the three placements you are least sure about with a "?".
+
+THE ZONES
+Z1  Internet                    Untrusted. Customers, partners, staff at home, attackers.
+Z2  Edge / DMZ                  Faces the internet. Should hold no sensitive data.
+Z3  Application tier            Business logic. No direct internet access.
+Z4  Data tier                   Databases and core systems. Only the app tier gets in.
+Z5  Payments zone               Crown jewels. The smallest door in the bank.
+Z6  Identity zone               Directory, authentication, internal DNS.
+Z7  Management zone             Where admins work from. Every session recorded.
+Z8  Security operations zone    SIEM, EDR console, scanners.
+Z9  Corporate user zone         Staff laptops, email, file shares, printers.
+Z10 Remote access zone          Where VPN users land.
+Z11 Backup and recovery zone    Backup copies the attacker must never reach.
+
+THE COMPONENTS
+C01  Edge firewall (next-generation)
+C02  Web application firewall (WAF) and reverse proxy
+C03  External load balancer for internet banking
+C04  Internet banking web servers (4)
+C05  Instant Transfer API gateway
+C06  Instant Transfer API application servers
+C07  Internet banking database
+C08  Core banking (T24)
+C09  Payment hub
+C10  Payment workstations PAYWS-01 and PAYWS-02
+C11  SWIFT Alliance and its hardware security module (HSM)
+C12  Active Directory domain controllers
+C13  Remote access VPN gateway
+C14  Jump host and privileged access vault (PAM)
+C15  SIEM and log collectors
+C16  Internal DNS resolvers
+C17  Public DNS for najdbank.example (the authoritative name servers)
+C18  Forward web proxy
+C19  Staff laptops
+C20  Backup server and immutable backup vault
+
+YOUR SHEET
+Component | Zone | Why (who reaches it, what it holds) | Sure? (yes / ?)
+
+PART B · ZONE COURT (15 minutes, whole class)
+1. The trainer reads out a component. Everyone shows the zone they chose.
+2. If the room disagrees, two people defend opposite placements, 60 seconds each.
+3. Anyone may ask one question. Then the class votes.
+4. The losing side may appeal once, with a new argument, not a louder one.
+5. The scribe records the final placement and the winning reason.
+
+QUESTIONS THAT WIN ARGUMENTS
+- If this component is taken over, what else can the attacker reach from here?
+- Who actually needs to connect to it, and from where?
+- Does it hold data, or does it only pass traffic through?
+- If it fails, what stops working?

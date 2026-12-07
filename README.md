@@ -26,6 +26,18 @@ Over the weekend, somebody ran the attack. It is Sunday 08:00 and it is your shi
 | Lab 4: tabletop incident response drill | `lab4-tabletop-roles.txt`, `lab4-containment-options.csv`, `lab4-decision-log.txt` | Read your role. No tools needed |
 | Lab 5: report to the CISO and the regulator | `lab5-report-template.txt`, `lab5-notification-checklist.txt` | Any text editor, ChatGPT or Claude |
 
+## Day 3: you are the architecture team (`day3/`)
+
+The board approved a rebuild called Najd 2.0. Five reviews, each one on your own first, then argued out as a group. Start with `day3/lab0-brief.txt`.
+
+| Lab | Files | Open them in |
+|---|---|---|
+| Lab 1: place the bank, then the zone court | `lab1-components.txt` | Any text editor |
+| Lab 2: firewall rules, then the change board | `lab2-firewall-rules.csv`, `lab2-change-requests.txt` | Excel or Google Sheets |
+| Lab 3: DNS forensics, then the salary-day war room | `lab3-zone-file.txt`, `lab3-dns-query-log.csv`, `lab3-firewall-dns.csv`, `lab3-war-room.txt`, `lab3-edge-options.csv` | Excel or Google Sheets, any text editor |
+| Lab 4: grill the cloud posture | `lab4-cloud-posture.csv`, `lab4-vendor-pitch.txt`, `lab4-grill-roles.txt` | Excel or Google Sheets |
+| Lab 5: the architecture review board | `lab5-review-sheet.txt`, `lab5-najd-2.0-architecture.png` | Any image viewer |
+
 ## One rule
 
 These files are synthetic, so you may paste them into an AI tool. Never do that with real bank data, real logs or real customer information.

@@ -1,0 +1,34 @@
+LAB 4 · GRILL THE CLOUD POSTURE
+Najd Digital Bank (fictional) · Go-live panel for the Instant Transfer API
+
+PART A · ON YOUR OWN (15 minutes)
+Open lab4-cloud-posture.csv. For every row decide:
+- Severity: Critical, High, Medium, Low, or Fine
+- Who fixes it: the bank, the vendor, or the cloud provider
+- Blocker: must it be fixed BEFORE go-live? Yes or no
+Then read lab4-vendor-pitch.txt and mark every claim the posture export contradicts.
+
+PART B · THE PANEL (30 minutes, whole class)
+The trainer plays Qimma Pay's CTO and defends the platform.
+Every panel member must ask at least two questions from their own role.
+The CTO may only be overruled with evidence: a row number from the export.
+
+THE PANEL
+01 CISO (chair)        Runs the panel. Gives the final decision and signs it.
+02 Cloud architect     Network, accounts, keys. Would you design it this way?
+03 Head of Digital     Wants the launch on Thursday. Argues for speed, honestly.
+04 Compliance          SAMA, NCA cloud controls, data inside the Kingdom, PDPL.
+05 Risk                What is the worst case, and how likely is it?
+06 SOC lead            Can we see an attack on this platform? With what logs?
+07 Procurement         What does the contract let us demand? What is missing?
+08 Operations          Backups, scaling, who gets called at 3 am.
+09 Internal audit      What evidence would you need to sign this off?
+
+THE DECISION (last 5 minutes)
+The CISO announces one of three:
+  GO       Launch Thursday as it is.
+  NO-GO    Do not launch until the platform is rebuilt.
+  GO WITH CONDITIONS   List the blockers to fix and verify before launch, and
+                       the items to fix within 30 and 90 days, each with an owner.
+
+The Head of Digital may ask for one exception. The panel votes on it.

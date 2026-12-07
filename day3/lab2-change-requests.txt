@@ -1,0 +1,64 @@
+LAB 2 · FIREWALL RULES AND THE CHANGE BOARD
+Najd Digital Bank (fictional)
+
+PART A · ON YOUR OWN (12 minutes)
+Open lab2-firewall-rules.csv. The firewall reads the rules from top to bottom
+and stops at the first match.
+For each rule decide: KEEP, FIX (say how) or DELETE. Look for:
+- rules that allow far more than the comment says they need (any, any)
+- rules that let one zone skip another (the DMZ talking straight to data)
+- paths yesterday's attacker used
+- rules nobody uses or owns any more
+- rules that can never be reached because a rule above them already matches
+- rules that do not log
+
+PART B · THE CHANGE BOARD (18 minutes, whole class)
+Nine change requests are waiting. Each person takes one and plays the requester.
+1. The requester reads the request and argues for it. 60 seconds. Push hard,
+   your business really does need it.
+2. The board (everyone else) asks questions, then decides:
+   APPROVE · APPROVE WITH CONDITIONS · REJECT
+3. A rejection must offer the requester another way to get the job done.
+4. A condition must be specific: which source, which destination, which port,
+   for how long, who owns it, and is it logged?
+5. The chair (rotating, the person who presented before you) announces the decision.
+
+THE REQUESTS
+
+CR-01 · Marketing
+"Our new analytics tool needs staff laptops to reach *.adinsights.example on 443
+directly. The proxy breaks its browser plugin. Campaign launches Sunday."
+
+CR-02 · Treasury
+"Keep rule R07. On weekends we approve payments from home over the VPN.
+Without it, payments wait until Sunday morning."
+
+CR-03 · Qimma Pay (the Transfer API vendor)
+"Give us a site-to-site VPN into the application tier, all ports, so our engineers
+can fix problems faster. Our SLA depends on it."
+
+CR-04 · DevOps
+"Allow SSH from developer laptops to production servers. Last month a hotfix took
+two hours because of the jump host."
+
+CR-05 · Internal Audit
+"Our analysts need read access to the data warehouse (tcp/1433) from their laptops
+for the year-end audit. Six weeks."
+
+CR-06 · Cloud team
+"Open tcp/443 from the internet to the new Transfer API load balancer in the cloud.
+It goes live next month."
+
+CR-07 · IT Operations
+"Allow ICMP and SNMP from our monitoring server MON-01 to every zone, so we can
+see when something goes down."
+
+CR-08 · Office of the CEO
+"The CEO wants remote desktop (tcp/3389) to his office PC from home, like before."
+
+CR-09 · Backup team
+"Let the backup server pull from the data tier on tcp/9102, and block every
+connection INTO the backup server, including from IT."
+
+RECORD FOR EACH REQUEST
+Request | Decision | Risk in one line | Conditions or the alternative offered

@@ -1,0 +1,13 @@
+option,change,what_it_covers,cost_points,time_to_deliver
+E01,Always-on DDoS protection and CDN in front of www AND api,Floods against the website and the API,4,1 month
+E02,Second DNS provider for the public zone,One DNS provider going down or being attacked,2,2 weeks
+E03,Registrar lock and MFA on the registrar account and named owners,Someone taking over the domain and changing name servers,1,1 day
+E04,DNSSEC signing of najdbank.example,Forged DNS answers on the way to the customer,2,1 month
+E05,Clean up the public zone: delete dead and internal records and give every record an owner,Subdomain takeover and leaking internal names,1,1 week
+E06,CAA record and certificate transparency monitoring,Someone getting a certificate for a bank name,1,1 week
+E07,Protective DNS on the internal resolvers and block port 53 for everyone else,Malware and data leaving through DNS,2,2 weeks
+E08,DNS analytics in the SIEM (tunneling and random-name alerts),Spotting DNS tunneling and infected machines,2,1 month
+E09,Global load balancing across two data centers,A whole data center going down,5,6 months
+E10,Fix email records: SPF -all and DMARC p=reject,Attackers sending email as najdbank.example,1,2 weeks
+E11,Bigger internet link: 10 to 40 Gbps,More capacity for normal traffic,4,3 months
+E12,Bug bounty for the public domains,Outside researchers finding what you missed,2,2 months
