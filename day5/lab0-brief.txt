@@ -1,0 +1,47 @@
+NAJD DIGITAL BANK · DAY 5 BRIEFING
+What the regulator expects
+
+Najd Digital Bank is fictional. Every name, number, address and domain in these files is synthetic.
+
+WHERE WE ARE
+Day 1  You mapped the attack paths. Eight findings, F1 to F8, went into a risk register.
+Day 2  Somebody walked one of them. A phished password, MFA fatigue, the VPN, a password
+       spray, svc-payreport in PAY-HUB-Operators. Four-eyes stopped a SAR 4.8M payment.
+       14 transfers through the API, SAR 263,000, left with no audit trail. The customer
+       list and the supplier master file (1,912 suppliers with IBANs) left the bank.
+       SEV 1. Policy IR-01 (fictional) gave two hours to notify the regulator.
+Day 3  You redesigned the bank: Najd 2.0. Rule R21 (any to any) deleted, DNS locked,
+       the cloud vendor Qimma Pay told no-go until it is fixed.
+Day 4  You rebuilt identity: MFA, segregation of duties, privileged access, the lifecycle.
+
+TODAY, THURSDAY 10 DECEMBER
+Three visitors are coming.
+- The regulator wants answers about the breach.
+- The auditors arrive to test the controls.
+- The board meets at 14:15 and will vote on the Najd 2.0 roadmap.
+Your job: prove that Najd is compliant, or say honestly where it is not.
+
+FIVE SEGMENTS, EACH ONE: ON YOUR OWN FIRST, THEN THE GROUP
+1  09:00  SAMA Cyber Security Framework   lab1-*   Self-assess, then the maturity court
+2  09:45  NCA ECC and the PDPL            lab2-*   Classify the leaked data, then the regulator call
+3  11:00  PCI DSS and SWIFT CSP           lab3-*   Shrink the card scope, then the scope negotiation
+4  12:50  Three lines, audits, evidence   lab4-*   Accept or reject evidence, then the mock audit
+5  14:15  The board meeting               lab5-*   One slide of priorities, then the board votes
+
+FILES
+lab1-sama-self-assessment.csv   12 controls, the evidence from the week, your score
+lab1-maturity-court.txt         The rules of the maturity court
+lab2-leaked-data.csv            Six data sets touched in the breach
+lab2-classify-and-notify.txt    Your classification sheet and the notice outline
+lab2-regulator-call-roles.txt   The bank team for the regulator call
+lab3-card-data-flow.csv         18 systems and the card data each one sees
+lab3-scope-options.csv          Ten ways to cut scope, with a points cost
+lab3-scope-and-swift.txt        The scope rules, the budget, and the SWIFT CSP check
+lab4-evidence-items.csv         15 pieces of evidence handed to the auditors
+lab4-mock-audit.txt             The audit scope, the roles and how to write a finding
+lab5-initiatives.csv            13 initiatives the bank could fund, with costs
+lab5-board-slide-template.txt   Your one slide for the board
+
+ONE RULE
+These files are synthetic, so you may paste them into an AI tool.
+Never do that with real bank data, real configurations or real customer information.

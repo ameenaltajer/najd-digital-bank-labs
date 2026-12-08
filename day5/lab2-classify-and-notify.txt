@@ -1,0 +1,44 @@
+LAB 2 · WHAT LEFT THE BANK, AND WHO MUST BE TOLD
+Najd Digital Bank (fictional) · The Day 2 breach, seen from the law
+
+THE SAUDI RULES, AT THE LEVEL OF PRINCIPLE
+- SAMA, the banking regulator, expects significant cyber incidents to be reported promptly
+  through its own channel. The bank's procedure sets the exact clock. At Najd that is
+  policy IR-01 (fictional): within 2 hours of a SEV 1 classification, then updates.
+- The Personal Data Protection Law (PDPL) is regulated by SDAIA, the Saudi Data and AI
+  Authority. Under its implementing regulations a personal data breach that may harm
+  people is notified to SDAIA within 72 hours of the bank becoming aware of it, and the
+  affected people are told without undue delay.
+- The NCA Essential Cybersecurity Controls also require incident management and
+  reporting for organizations in their scope.
+- Personal data is any data that identifies a living person, directly or together with
+  other data. A company's own details are not personal data. A sole trader's often are.
+
+PART A · ON YOUR OWN (12 minutes)
+Open lab2-leaked-data.csv. For each data set D1 to D6 decide:
+
+ID | Personal data? (yes / no / partly) | Whose? | How harmful if misused? (high / medium / low) |
+Who must be told (SAMA, SDAIA, the people affected, receiving banks, suppliers, others) | By when
+
+Then write the outline of ONE notice to SDAIA, in eight lines or fewer:
+1. Who we are and who to call back
+2. What happened and when we became aware
+3. What personal data, about how many people
+4. The likely consequences for them
+5. What we have done and are doing
+6. What we are telling the people affected
+7. What we do not know yet
+8. When the next update comes
+
+PART B · THE REGULATOR CALL (20 minutes, whole class)
+The trainer plays a supervision officer from the regulator. It is Thursday morning.
+The bank team (see lab2-regulator-call-roles.txt) answers the call together.
+The officer asks about the breach: what happened, when you knew, what you did, what you
+told whom, what you still do not know, and what you will change.
+
+RULES OF THE CALL
+- One person answers each question. Name who before you speak.
+- If you do not know, say so, and say when you will know.
+- Never guess a number. Never blame a person.
+- The officer may ask for evidence. Say which record proves it.
+- The scribe writes down every promise the bank makes, with an owner and a date.

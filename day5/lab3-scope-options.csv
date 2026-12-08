@@ -1,0 +1,11 @@
+option,change,points,what_it_removes_from_scope,catch
+O1,"Segment a card data environment (CDE): its own firewall, its own jump servers, MFA, logs to the SIEM",4,Everything on the flat network that has no reason to reach card systems,Needed before most other cuts count. Every allowed path into the CDE must be named
+O2,Tokenization service: systems outside the CDE get a token instead of the card number,4,"Fraud engine, mobile backend, analytics, CRM once fed tokens",The token vault itself is in the CDE
+O3,"Pause call recording while the card number is spoken, or move card entry to keypad tones masked from the agent",2,Call recording platform,Old recordings still hold card numbers: purge or isolate them
+O4,Mask card numbers in the CRM and block card-number patterns in the notes field,1,CRM,Past notes must be cleaned
+O5,Data loss prevention on email: block messages with card numbers,1,Email and file shares,Teams need another way to share a card reference: use the token
+O6,Purge the two old card tables from the warehouse,1,Analytics (with O2 for new data),Find out who still uses the reports
+O7,Synthetic test cards only; delete the 2025 production copy,1,Test environment,Developers lose realistic data: generate it
+O8,"Separate backups for the CDE, encrypted, restored only into the CDE",1,General backups,The CDE backups stay in scope
+O9,Outsource card issuing and processing to a PCI DSS validated processor,7,Most of the card systems,Takes a year. The bank stays accountable and must still manage the provider
+O10,Encrypt the whole data center disk,3,Nothing,Disk encryption does not reduce PCI scope on its own

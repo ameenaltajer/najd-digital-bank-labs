@@ -38,6 +38,19 @@ The board approved a rebuild called Najd 2.0. Five reviews, each one on your own
 | Lab 4: grill the cloud posture | `lab4-cloud-posture.csv`, `lab4-vendor-pitch.txt`, `lab4-grill-roles.txt` | Excel or Google Sheets |
 | Lab 5: the architecture review board | `lab5-review-sheet.txt`, `lab5-najd-2.0-architecture.png` | Any image viewer |
 
+## Day 5: you prove it (`day5/`)
+
+The regulator wants answers about the breach, the auditors have arrived and the board meets this afternoon. Five reviews, each one on your own first, then argued out as a group. Start with `day5/lab0-brief.txt`.
+
+| Lab | Files | Open them in |
+|---|---|---|
+| Briefing | `lab0-brief.txt` | Any text editor |
+| Lab 1: SAMA self-assessment, then the maturity court | `lab1-sama-self-assessment.csv`, `lab1-maturity-court.txt` | Excel or Google Sheets |
+| Lab 2: classify the leak, then the regulator call | `lab2-leaked-data.csv`, `lab2-classify-and-notify.txt`, `lab2-regulator-call-roles.txt` | Excel or Google Sheets, any text editor |
+| Lab 3: shrink the card scope, then the SWIFT check | `lab3-card-data-flow.csv`, `lab3-scope-options.csv`, `lab3-scope-and-swift.txt` | Excel or Google Sheets |
+| Lab 4: accept or reject the evidence, then the mock audit | `lab4-evidence-items.csv`, `lab4-mock-audit.txt` | Excel or Google Sheets |
+| Lab 5: the board meeting | `lab5-initiatives.csv`, `lab5-board-slide-template.txt` | Excel or Google Sheets, any text editor |
+
 ## One rule
 
 These files are synthetic, so you may paste them into an AI tool. Never do that with real bank data, real logs or real customer information.

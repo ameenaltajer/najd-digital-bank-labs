@@ -1,0 +1,46 @@
+LAB 1 · SELF-ASSESS NAJD AGAINST SAMA, THEN THE MATURITY COURT
+Najd Digital Bank (fictional) · SAMA Cyber Security Framework
+
+THE SCALE (SAMA CSF maturity levels)
+0  Non-existent              Nothing is in place
+1  Ad hoc                    Done sometimes, depends on who is on shift
+2  Repeatable but informal   Done the same way each time, but not written down or approved
+3  Structured and formalized Documented, approved, implemented, and you can show the evidence
+4  Managed and measurable    Measured with metrics, reviewed for effectiveness
+5  Adaptive                  Improved continuously from threats and results
+SAMA expects at least level 3. Below 3 is a finding.
+
+PART A · ON YOUR OWN (12 minutes)
+Open lab1-sama-self-assessment.csv. For each of the 12 controls:
+1. Read the evidence from the week.
+2. Give a score from 0 to 5 in your_score_0_to_5.
+3. One line in why_this_score. Point to the evidence, not to your feeling.
+4. In missing_for_level_3, write the exact document, approval or evidence that is missing.
+Mark the two controls you would most like to argue about.
+
+TEST FOR LEVEL 3 (all four, or it is not level 3)
+[ ] Documented    a policy, standard or procedure says what must happen
+[ ] Approved      the right authority signed it, and it is in date
+[ ] Implemented   it actually runs, everywhere it should
+[ ] Evidenced     records prove it ran during the period
+
+PART B · THE MATURITY COURT (18 minutes, whole class)
+Two benches:
+  THE BANK      4 people. You argue the HIGHEST honest score. Use evidence.
+  THE AUDITORS  4 people. You argue the LOWEST fair score. Use evidence.
+  THE CLERK     1 person. Records each verdict and the winning reason.
+
+For each control the trainer calls:
+1. The bank states its score and its best piece of evidence (30 seconds).
+2. The auditors reply with their score and the gap (30 seconds).
+3. One rebuttal each (15 seconds).
+4. The whole class votes on the level. Majority wins. The trainer breaks ties.
+
+RULES
+- "We do it every time" without a record is level 2, at best.
+- A control that worked once in a crisis is not proof that it is managed.
+- A policy past its review date is not approved any more.
+- You may change sides' minds only with evidence from the files.
+
+WHAT THE CLERK RECORDS
+Control | Bank score | Auditor score | Verdict | The deciding piece of evidence

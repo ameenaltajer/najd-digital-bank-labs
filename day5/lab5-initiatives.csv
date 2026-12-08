@@ -1,0 +1,14 @@
+id,initiative,fixes,regulation_it_serves,cost_sar_million,time_to_deliver,owner_role
+I01,Patch and replace the VPN; move remote staff and vendors to zero trust access,"F1, Day 2 VPN path","SAMA CSF, NCA ECC",3.0,3 months,Head of IT operations
+I02,"Phishing-resistant MFA everywhere, including the vendor portal","F6, F8, MFA fatigue","SAMA CSF, NCA ECC, SWIFT CSP",1.5,2 months,CISO
+I03,Privileged access management for T24 and domain admins,"F7, svc-payreport","SAMA CSF, SWIFT CSP, PCI DSS",2.0,4 months,Head of IT operations
+I04,Connect the payment hub and the API to the SIEM; 24/7 monitoring,Day 2 blind spot,"SAMA CSF, SWIFT CSP, PCI DSS",2.5,3 months,SOC manager
+I05,Build the Najd 2.0 zones; delete R21 and R07; payments zone with no internet,Day 3 rules and design,"SAMA CSF, SWIFT CSP, PCI DSS",4.0,9 months,Chief Architect
+I06,"Fix the Instant Transfer API: token checks, object-level access, an audit trail","F3, F4, F5, Day 2 transfers","SAMA CSF, PDPL",1.0,2 months,Head of Digital
+I07,Card data environment and tokenization,Lab 3 scope,PCI DSS,3.5,6 months,Head of Cards
+I08,Harden the SWIFT environment for the next attestation,Lab 3 attestation check,SWIFT CSP,1.5,4 months,Head of Payments
+I09,"Third-party program: contract clauses, Qimma Pay remediation, vendor MFA","F6, Day 3 vendor","SAMA CSF, NCA ECC",0.8,6 months,Procurement Manager
+I10,"Joiners, movers, leavers and quarterly independent access reviews","Day 4, E03","SAMA CSF, PCI DSS",1.2,4 months,Head of HR and the CISO
+I11,"Data classification, DLP and a breach notification runbook","Day 2 data loss, Lab 2","PDPL, SAMA CSF",1.0,3 months,Data protection officer
+I12,"Governance: re-approve the policy, run the cyber committee, yearly SAMA self-assessment","Lab 1, E02","SAMA CSF, NCA ECC",0.3,1 month,CISO and Compliance
+I13,Awareness program with reporting button and repeat-clicker coaching,F8,"SAMA CSF, NCA ECC, SWIFT CSP",0.4,2 months,CISO office

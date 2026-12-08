@@ -1,0 +1,32 @@
+LAB 2 · THE REGULATOR CALL · THE BANK TEAM
+Najd Digital Bank (fictional)
+
+The trainer plays the regulator's supervision officer.
+Nine seats on the bank side. If fewer than nine are present, merge 07 into 05 and 09 into 08.
+
+01 CISO (lead)              Opens, answers "what happened" and "what you changed".
+02 Head of Compliance       Owns the notifications: SAMA, SDAIA, the clocks, the records.
+03 Data protection officer  Which data, whose, how harmful. The SDAIA notice.
+04 Incident commander       The timeline: when you knew, when you classified, what you did.
+05 Head of Payments         The SAR 4.8M payment, the 14 transfers, the receiving banks.
+06 Head of IT operations    Containment: accounts, the VPN, PAYWS-02, the API.
+07 Fraud lead               Recall of the money, customers made whole.
+08 Communications           What customers and the public were told, and when.
+09 Scribe                   Every promise to the regulator, with an owner and a date.
+
+THE BANK'S FACTS (from Day 2, all fictional)
+Thu 3 Dec 11:43   The procurement manager types her password on a fake page
+Thu 3 Dec 12:07   Six MFA pushes, the sixth approved; the attacker adds a phone
+Fri 4 Dec 02:14   Password spray from her VPN session; the service desk lead account falls
+Fri 4 Dec 02:47   svc-payreport created and added to PAY-HUB-Operators
+Sat 5 Dec 01:31   SAR 4,800,000 payment created; approval refused by four-eyes
+Sat 5 Dec 01:37   Customer list taken through the API with a forged admin token
+Sat 5 Dec 01:40   14 instant transfers, SAR 263,000, to three accounts at two banks
+Sat 5 Dec 02:28   Supplier master file, 1,912 suppliers with IBANs, uploaded outside
+Sun 6 Dec 09:15   SEV 1 declared
+Sun 6 Dec 11:02   First notice sent to the regulator
+
+WHAT YOU DO NOT KNOW YET (say so if asked)
+- Who the attacker is
+- Which emails in the procurement manager's mailbox were opened
+- Whether the money at the receiving banks can all be recovered

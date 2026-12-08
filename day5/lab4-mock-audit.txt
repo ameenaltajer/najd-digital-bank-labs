@@ -1,0 +1,41 @@
+LAB 4 · ACCEPT OR REJECT THE EVIDENCE, THEN THE MOCK AUDIT
+Najd Digital Bank (fictional) · Internal audit of cyber controls, period 1 Jul - 30 Nov 2026
+
+PART A · ON YOUR OWN (12 minutes)
+Open lab4-evidence-items.csv. For each of the 15 items decide ACCEPT or REJECT and why.
+Use the six questions:
+1. Is it for the right period?        Dated, inside the period under audit
+2. Is it complete?                    Pulled from the system, not typed by hand
+3. Is the reviewer independent?       Not the person being reviewed
+4. Was it approved?                   By the right authority, with a date
+5. Did anything actually change?      The system shows it
+6. Are the exceptions explained?      Owner, reason, expiry
+Careful: real evidence can still prove a gap. Accept it, and write the finding.
+
+PART B · THE MOCK AUDIT (30 minutes, whole class)
+THE AUDIT TEAM (4)                    THE BANK, THE AUDITEES (5)
+01 Audit lead, access and identity    05 CISO
+02 Auditor, incident management       06 Head of IT operations
+03 Auditor, third parties             07 Head of Payments
+04 Auditor, governance and risk       08 Procurement Manager
+                                      09 Head of Compliance
+The trainer chairs the audit committee and settles disputes.
+
+HOW IT RUNS
+10 min  Fieldwork. Auditors ask for evidence and question the auditees. Auditees answer
+        only with what is in the files. "We will send it later" is recorded as not provided.
+8 min   Auditors write up to four findings, one per auditor.
+8 min   Closing meeting. Each finding is read out. The bank agrees or disputes, and gives a
+        management response.
+4 min   The audit committee chair rates any disputed finding and closes.
+
+HOW TO WRITE A FINDING
+Condition       What you found. Facts only.
+Criteria        What should be: the policy, SAMA CSF, PCI DSS, SWIFT CSP.
+Cause           Why the gap exists. A process, not a person.
+Effect          What could happen to the bank, its customers or its money.
+Recommendation  What to change.
+Rating          High, Medium or Low.
+
+MANAGEMENT RESPONSE
+Agree or disagree | Action | Owner (a role) | Target date

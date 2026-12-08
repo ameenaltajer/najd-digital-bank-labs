@@ -1,0 +1,45 @@
+LAB 3 · SHRINK THE CARD SCOPE, THEN THE SWIFT CHECK
+Najd Digital Bank (fictional) · PCI DSS v4 and SWIFT CSP
+
+THE PCI DSS SCOPE RULE
+In scope: every system that stores, processes or transmits card numbers (the card data
+environment, CDE), and every system that is connected to it or can affect its security.
+Out of scope: systems that never see a card number and cannot reach the CDE.
+Fewer systems in scope = fewer controls to run, less to audit, less to breach.
+
+PART A · ON YOUR OWN (12 minutes)
+Open lab3-card-data-flow.csv. For each of the 18 systems:
+1. your_scope_today:  IN (handles card numbers), CONNECTED (can reach or affect the CDE),
+                      or OUT.
+2. your_scope_after:  the same, after your changes.
+3. how_you_cut_it:    the change that moves it, using lab3-scope-options.csv.
+Count: how many systems are in scope today (IN plus CONNECTED)? How many after?
+
+PART B · SCOPE NEGOTIATION (20 minutes, three teams of three)
+Each team has a budget of 14 points to spend on the options in lab3-scope-options.csv.
+8 minutes: choose your options. Show which systems leave scope, and which stay and why.
+6 minutes: each team presents in 2 minutes. The trainer, as the bank's PCI assessor, may
+           reject a cut that does not really remove the card data.
+6 minutes: the SWIFT check below, whole class.
+The team with the smallest honest scope wins. Honest means the assessor accepted it.
+
+THE SWIFT CSP CHECK (whole class, 6 minutes)
+SWIFT launched its Customer Security Programme in 2016, after the Bangladesh Bank heist.
+Every SWIFT user attests every year against the Customer Security Controls Framework,
+and the attestation must be backed by an independent assessment.
+Najd must attest this year. For each control area below say PASS or FAIL, and give the
+evidence from this week.
+
+Control area (from the CSCF)                  PASS/FAIL   Evidence from the week
+SWIFT environment protection (own zone)
+Restriction of internet access
+Operating system privileged account control
+Security updates
+Multi-factor authentication
+Logical access control
+Logging and monitoring
+Transaction business controls
+Cyber incident response planning
+Security training and awareness
+
+Then answer: which three would you fix first, and which Najd 2.0 initiative does each?

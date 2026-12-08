@@ -1,0 +1,40 @@
+LAB 5 · THE BOARD MEETING
+Najd Digital Bank (fictional) · Board of directors, Thursday 10 December, 14:15
+
+The board meets to vote the Najd 2.0 roadmap. The CEO, Faisal Al-Otaibi, is present.
+The trainer chairs the board.
+Year-one budget the board can approve: SAR 15 million.
+The 13 initiatives on the table are in lab5-initiatives.csv. They cost SAR 22.7 million.
+You cannot have everything.
+
+PART A · ON YOUR OWN, THEN AS A TEAM (12 minutes, three teams of three)
+5 minutes alone: pick your top five initiatives and one line on why for each.
+7 minutes as a team: agree ONE slide, using the template below.
+
+THE SLIDE (one screen, no more)
+Title:   Najd 2.0: our five priorities for year one
+
+#  Initiative   The finding it closes (which day)   The rule it satisfies   SAR M   Owner (role)
+1
+2
+3
+4
+5
+                                                                   Total:   ____ / 15.0
+
+The risk we ask the board to accept for now (one line, and why):
+
+The one decision we need from the board today:
+
+PART B · THE BOARD (15 minutes)
+- Each team pitches in 2 minutes. No more. The chair will stop you.
+- The board asks each team one hard question (the chair and the CEO ask).
+- Then every participant has 3 votes for initiatives, from any team's slide.
+- The roadmap is the initiatives with the most votes, inside SAR 15 million.
+- The chair reads the final roadmap and the risks the board has accepted.
+
+WHAT A BOARD WANTS TO HEAR
+- Money and risk, not technology. "This stops the payment fraud path", not "we buy PAM".
+- What happens if we do not do it.
+- Who owns it, and when it is done.
+- What you are NOT doing, and why that is acceptable.
