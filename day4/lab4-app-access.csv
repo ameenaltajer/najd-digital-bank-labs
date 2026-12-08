@@ -1,0 +1,34 @@
+application,user_id,app_role,granted,granted_by,last_used
+PAY-HUB,s.alqahtani,"TRO (maker, weekend beneficiary approval)",2021-03-14,it.sd01,2026-12-08
+PAY-HUB,tro.officer02,"TRO (maker, weekend beneficiary approval)",2022-05-02,it.sd01,2026-12-08
+PAY-HUB,tro.officer03,"TRO (maker, weekend beneficiary approval)",2023-01-15,it.sd02,2026-11-26
+PAY-HUB,tro.officer04,"TRO (maker, weekend beneficiary approval)",2023-09-10,k.alharbi,2026-12-07
+PAY-HUB,tro.officer05,"TRO (maker, weekend beneficiary approval)",2024-02-04,k.alharbi,2026-12-08
+PAY-HUB,trs.sup01,"TRS (checker, limits)",2020-11-22,it.sd01,2026-12-08
+PAY-HUB,trs.sup02,"TRS (checker, limits)",2022-01-09,it.sd01,2026-12-08
+PAY-HUB,trs.sup02,"TRO (maker, weekend beneficiary approval)",2025-06-01,it.sd02,2026-11-30
+PAY-HUB,r.almutairi,"APS (approve bank detail changes, create payments)",2019-04-07,it.sd01,2026-12-08
+PAY-HUB,n.aldossari,PRM (change and approve supplier bank details),2020-02-16,it.sd01,2026-12-03
+PAY-HUB,k.alharbi,"ITSD (create accounts, assign roles)",2018-09-02,it.ops03,2026-12-04
+PAY-HUB,it.admin05,PHO (operators group),2024-11-20,k.alharbi,2026-10-12
+PAY-HUB,svc-payreport,PHO (operators group),2026-12-04,k.alharbi,2026-12-05
+PAY-HUB,ap.clerk04,AP maker (supplier payment requests),2022-10-02,it.sd01,2026-11-19
+HR-PAYROLL,hr.sys01,Payroll administrator,2020-09-13,it.sd01,2026-12-03
+HR-PAYROLL,hr.officer02,"Payroll editor (salary, bank account)",2020-05-17,hr.sys01,2026-12-08
+HR-PAYROLL,hr.analyst.03,"Payroll editor (salary, bank account)",2021-01-10,hr.sys01,2026-11-24
+HR-PAYROLL,hr.analyst.01,Viewer,2023-04-02,hr.sys01,2026-12-08
+AP-SYSTEM,hr.analyst.03,AP processor (create supplier and payroll payments),2026-07-01,it.sd02,2026-12-08
+AP-SYSTEM,ap.clerk01,AP processor,2021-06-13,it.sd01,2026-12-08
+AP-SYSTEM,ap.clerk04,AP processor,2022-10-02,it.sd01,2026-11-19
+T24,m.alshehri,T24 administrator,2018-06-10,it.ops03,2026-12-08
+T24,teller.014,"Branch teller (cash, deposits)",2021-09-05,it.sd01,2026-12-06
+T24,teller.022,"Branch teller (cash, deposits)",2022-04-17,it.sd01,2026-05-13
+T24,cc.agent07,Customer view,2022-02-13,it.sd01,2026-12-08
+T24,test-admin,T24 administrator,2022-10-10,it.ops03,2026-07-19
+CLOUD-CONSOLE,dig.cloud01,Administrator,2024-05-02,Qimma Pay,2026-12-08
+CLOUD-CONSOLE,dig.cloud02,Administrator,2024-05-02,Qimma Pay,2026-12-07
+CLOUD-CONSOLE,cnt.qimma02,Administrator,2025-03-01,Qimma Pay,2026-06-28
+CLOUD-CONSOLE,it.infra02,Read only,2026-03-05,dig.cloud01,2026-12-01
+SWIFT,ops.swift01,Operator (maker),2020-08-08,it.sec01,2026-12-08
+SWIFT,ops.swift02,Verifier (checker),2021-02-01,it.sec01,2026-12-08
+BACKUP,it.infra02,Backup administrator,2017-11-05,it.ops03,2026-12-02

@@ -38,6 +38,19 @@ The board approved a rebuild called Najd 2.0. Five reviews, each one on your own
 | Lab 4: grill the cloud posture | `lab4-cloud-posture.csv`, `lab4-vendor-pitch.txt`, `lab4-grill-roles.txt` | Excel or Google Sheets |
 | Lab 5: the architecture review board | `lab5-review-sheet.txt`, `lab5-najd-2.0-architecture.png` | Any image viewer |
 
+## Day 4: you rebuild identity (`day4/`)
+
+Every step of the breach was an identity failure: a phished password, an approved push, a sprayed account, a new service account, a forged token. Five reviews, each one on your own first, then argued out as a group. Start with `day4/lab0-brief.txt`.
+
+| Lab | Files | Open them in |
+|---|---|---|
+| Briefing | `lab0-brief.txt` | Any text editor |
+| Lab 1: rate the logins, then the MFA council | `lab1-login-journeys.txt`, `lab1-mfa-options.csv` | Excel or Google Sheets, any text editor |
+| Lab 2: the role matrix, then the exception court | `lab2-role-matrix.csv`, `lab2-role-members.csv`, `lab2-exception-court.txt` | Excel or Google Sheets |
+| Lab 3: the privileged account inventory, then the vishing drill | `lab3-privileged-accounts.csv`, `lab3-vishing-drill.txt` | Excel or Google Sheets. Caller cards come from the trainer |
+| Lab 4: the access review, then the certification committee | `lab4-hr-roster.csv`, `lab4-directory-export.csv`, `lab4-app-access.csv`, `lab4-certification.txt` | Excel or Google Sheets (filter, pivot table or VLOOKUP) |
+| Lab 5: red team against blue team | `lab5-control-cards.csv`, `lab5-red-vs-blue.txt` | Excel or Google Sheets. Blue: do not read the red team section |
+
 ## Day 5: you prove it (`day5/`)
 
 The regulator wants answers about the breach, the auditors have arrived and the board meets this afternoon. Five reviews, each one on your own first, then argued out as a group. Start with `day5/lab0-brief.txt`.

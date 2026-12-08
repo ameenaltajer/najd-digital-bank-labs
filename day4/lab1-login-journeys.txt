@@ -1,0 +1,61 @@
+LAB 1 · RATE THE LOGINS, THEN THE MFA COUNCIL
+Najd Digital Bank (fictional)
+
+PART A · ON YOUR OWN (10 minutes)
+For each of the eight login journeys below write one line:
+Journey | Today's score for phishing resistance (0 to 5) | The attack that beats it today |
+The option you would choose from lab1-mfa-options.csv
+
+Scoring guide
+0  A password alone, or nothing a stranger could not find out
+1  A second step a fake page or a tired user can hand over (SMS, simple push)
+2  A second step that is harder to hand over but can still be relayed (number
+   matching, app codes, hardware codes)
+5  Phishing-resistant: the proof is bound to the real website or device and cannot
+   be typed into, or approved on, a fake page (FIDO2 security keys, passkeys)
+
+THE EIGHT JOURNEYS
+
+J1 · Customer mobile app (about 1.9 million customers)
+   Today: password, plus an SMS code for new beneficiaries and transfers over SAR 5,000.
+   Note: a lookalike site, najdbank-secure.example, has been reported twice this month.
+
+J2 · Staff remote access VPN (about 900 staff, about 300 use it weekly)
+   Today: password, plus a push to the authenticator app: Approve or Deny.
+   Note: Thursday 12:07. Six pushes in nine minutes. The sixth was approved.
+
+J3 · Admin console for core banking (T24)
+   Today: the shared account t24-admin. One password, known to six administrators.
+   No second factor. Finding F7 from Day 1.
+
+J4 · Vendor portal (about 140 users at 35 suppliers)
+   Today: password only. Suppliers can change their own bank details.
+   Note: Thursday 12:40, an IBAN was changed with no second check.
+
+J5 · SWIFT Alliance operator and verifier logins (a handful of people)
+   Today: password, plus a six-digit code from a hardware token.
+
+J6 · Staff email (about 900 staff)
+   Today: password, plus a push. Inside the office network: "MFA not required".
+
+J7 · Cloud console for the Instant Transfer API account (11 users)
+   Today: password. MFA is switched on for 6 of the 11 users. The root account has no MFA
+   and its access keys were used 3 days ago.
+
+J8 · IT help desk password and MFA reset (by phone)
+   Today: the caller gives their employee ID and date of birth. The agent resets the
+   password and, if asked, removes the old MFA device so a new one can be added.
+
+PART B · THE MFA COUNCIL (17 minutes, whole class)
+Roles: eight journey owners (one each) and one CISO who chairs.
+1. Each journey owner pitches the option they want, in 45 seconds, with its cost.
+2. The class has ONE budget of 20 points for the whole bank.
+3. Options marked as covering several journeys are paid once, not per journey.
+4. No staff or admin journey may end the day on SMS or a simple push.
+5. Every choice must answer one question from the floor:
+   "What will users do when this annoys them?"
+6. The CISO breaks ties and signs the final plan.
+
+RECORD
+Journey | Option chosen | Points | Why it beats the cheaper option | Owner
+Total points used: ___ of 20

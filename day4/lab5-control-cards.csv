@@ -1,0 +1,13 @@
+card,control,what_it_does,cost_points
+K01,FIDO2 keys and passkeys for all staff,"Staff sign in with a security key or a passkey. No password alone, no pushes to approve",4
+K02,Number matching on push,Staff must type the number shown on the sign-in screen into the push app,1
+K03,Alert and approve new MFA devices,A new authenticator needs approval by a second person and alerts the SOC,1
+K04,Vendor portal MFA and callback,Vendor portal users need MFA; bank detail changes are confirmed by phone on the number on file,2
+K05,Breached-password screening,Passwords found in breach lists are refused and existing ones are forced to change,1
+K06,Managed devices only,VPN and admin tools accept only bank-managed devices,2
+K07,PAM and just-in-time admin,Admin rights checked out through the vault; any change to a privileged or payments group needs a second approver,3
+K08,Help desk verification,Password and MFA resets need a callback to the HR number and manager approval in the ticket,1
+K09,Beneficiary second approval,No weekend auto-approval; every new beneficiary needs a second approver and waits 24 hours for its first payment,1
+K10,Server-side token validation,"The API checks signature, algorithm, expiry, audience and permission on every call, and logs it",2
+K11,Joiner-mover-leaver and reviews,"HR events drive access; leavers, stale keys and over-broad roles removed; quarterly reviews",2
+K12,Phishing awareness training,Quarterly training and phishing simulations for all staff,1

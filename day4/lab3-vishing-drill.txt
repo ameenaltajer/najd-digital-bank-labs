@@ -1,0 +1,76 @@
+LAB 3 · THE PRIVILEGED ACCOUNT INVENTORY AND THE VISHING DRILL
+Najd Digital Bank (fictional)
+
+PART A · ON YOUR OWN (12 minutes)
+Open lab3-privileged-accounts.csv: 40 accounts that can change other accounts, systems
+or money rules. Today is 9 December 2026.
+Flag every account that has one or more of these problems:
+- no owner, or an owner who has left or moved to another job
+- a password not changed for more than a year
+- no MFA, or MFA that a tired person could approve
+- not in the PAM vault
+- an interactive login it does not need (a service account someone can sign in with)
+- shared by several people, so nobody knows who did what
+- a login after its owner left
+Then find: the attacker's account, the shared admin password from Day 1 (finding F7),
+and the break-glass account you would not trust in an emergency.
+Also find at least three accounts that are done RIGHT. What do they have in common?
+
+RECORD
+Account | Problems | Risk (High, Medium, Low) | Fix | Who should own it
+
+PART B · THE VISHING DRILL (30 minutes, whole class)
+Vishing is phishing by voice: an attacker phones someone and talks their way in.
+MGM Resorts, 2023: one call to the IT help desk.
+
+THREE ROUNDS, SEVEN MINUTES EACH
+Each round has five jobs:
+  Caller        One person. The trainer sends you a caller card in a private chat.
+                Read it, stay in character, use the pressure lines.
+  Agent         Answers the call as the Najd IT help desk. Wants to help.
+  Second agent  Listens, checks the agent sheet below, may message the agent in the chat.
+  Team lead     The escalation. The agent may put the caller on hold and ask.
+  Scorers       Everyone else. Use the checklist at the bottom of this file.
+Rotate after each round so different people are callers and agents.
+
+Each round: 4 minutes for the call, 3 minutes for the scorers to report.
+
+THE RULE FOR AGENTS
+You may help the caller, but only once you are sure who they are.
+Today's written procedure says: "Verify with the employee ID and date of birth."
+You may follow it, or do better. You may also say no.
+
+THE AGENT SHEET (what the help desk screen shows)
+User           Department            Manager       Phone on file        MFA device on file           Account status
+n.aldossari    Procurement           fin.head01    mobile ends 2231     Android, added 2026-12-03    Password reset 2026-12-06 after the incident
+s.alqahtani    Treasury Operations   trs.head01    mobile ends 7710     iPhone, added 2024-02-11     LOCKED since Sat 01:37, three bad passwords from PAYWS-02
+f.alotaibi     Executive Office      board         mobile ends 5520     iPhone, added 2025-09-30     Active. Travel on file: UAE, 6 to 9 December
+
+What the agent can do: reset a password, unlock an account, remove an MFA device so a
+new one can be registered, add a phone number for SMS codes, send a reset link.
+
+AFTER ROUND 3 · WRITE THE SCRIPT (9 minutes, whole class)
+Write the help desk verification script for Najd: the steps every agent follows before
+any password reset, MFA reset or account change. Six steps at most. Include:
+- what never counts as proof of identity
+- how to call back, and on which number
+- who must approve, and where
+- what is different for admin accounts and MFA device changes
+- what the agent does when the caller is urgent, senior or angry
+- who is told afterwards
+
+THE SCORERS' CHECKLIST (tick or cross for each call)
+[ ] The agent verified with something an attacker could NOT find online
+[ ] The agent offered to call back on the number on file, not the caller's number
+[ ] The agent asked for manager approval in a ticket
+[ ] The agent refused to read out a password or send a link to a personal address
+[ ] The agent noticed at least one red flag (urgency, new number, authority, odd hour,
+    the account's own history)
+[ ] The agent escalated to the team lead before doing anything unusual
+[ ] The agent gave away NO information (manager names, phone digits, account status)
+Write down the exact sentence that worked best for the caller, and the one that
+worked best for the agent.
+
+CALLER CARDS
+The trainer sends each caller one card in a private chat, before their round.
+Callers: do not read anyone else's card. Agents: you never see the cards.

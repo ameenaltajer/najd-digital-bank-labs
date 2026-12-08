@@ -1,0 +1,7 @@
+role_code,role_name,members,P01_create_supplier,P02_change_supplier_bank_details,P03_approve_bank_detail_change,P04_create_beneficiary,P05_approve_beneficiary,P06_create_payment,P07_approve_payment,P08_release_payment,P09_change_payment_limits,P10_export_supplier_master,P11_create_user_accounts,P12_assign_roles_and_groups,note
+TRO,Treasury Operations Officer,6,-,-,-,Y,Y,Y,-,Y,-,-,-,-,Weekend beneficiary approval added in 2025 because one officer covers Fri and Sat
+TRS,Treasury Operations Supervisor,2,-,-,-,-,Y,-,Y,Y,Y,-,-,-,Limit changes added so supervisors can handle large settlements
+APS,Accounts Payable Supervisor,1,Y,-,Y,-,-,Y,-,-,-,Y,-,-,Approves supplier bank detail changes raised by procurement
+PRM,Procurement Manager,1,Y,Y,Y,-,-,-,-,-,-,Y,-,-,Approve right added in 2024 to speed up supplier onboarding
+ITSD,IT Service Desk Lead,1,-,-,-,-,-,-,-,-,-,-,Y,Y,Creates accounts and assigns groups for all business systems
+PHO,PAY-HUB-Operators (technical group),3,-,-,-,Y,Y,Y,-,-,-,Y,-,-,Created for batch jobs and support. Members are listed in lab2-role-members.csv

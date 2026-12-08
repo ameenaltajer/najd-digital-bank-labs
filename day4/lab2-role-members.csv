@@ -1,0 +1,15 @@
+user_id,role_code,added,added_by,ticket,note
+s.alqahtani,TRO,2021-03-14,it.sd01,CHG-1022,Weekend shift officer
+tro.officer02,TRO,2022-05-02,it.sd01,CHG-1410,
+tro.officer03,TRO,2023-01-15,it.sd02,CHG-1688,
+tro.officer04,TRO,2023-09-10,k.alharbi,CHG-2034,
+tro.officer05,TRO,2024-02-04,k.alharbi,CHG-2290,
+trs.sup02,TRO,2025-06-01,it.sd02,CHG-2871,Temporary cover during Hajj leave
+trs.sup01,TRS,2020-11-22,it.sd01,CHG-0841,
+trs.sup02,TRS,2022-01-09,it.sd01,CHG-1207,
+r.almutairi,APS,2019-04-07,it.sd01,CHG-0412,
+n.aldossari,PRM,2020-02-16,it.sd01,CHG-0655,"Approve right added 2024-03-03, CHG-2311"
+k.alharbi,ITSD,2018-09-02,it.ops03,CHG-0107,
+it.admin05,PHO,2024-11-20,k.alharbi,CHG-2655,For payment hub support
+svc-batch01,PHO,2020-06-30,it.ops03,CHG-0730,Nightly settlement batch
+svc-payreport,PHO,2026-12-04,k.alharbi,,Added 02:47

@@ -1,0 +1,55 @@
+LAB 2 · THE ROLE MATRIX AND THE EXCEPTION COURT
+Najd Digital Bank (fictional) · Payment hub (PAY-HUB) roles
+
+PART A · ON YOUR OWN (10 minutes)
+Open lab2-role-matrix.csv. Each row is a role, each P column a permission (Y = has it).
+1. Find every role that holds BOTH halves of one control, for example:
+   - creates something AND approves it
+   - changes something AND approves the change
+   - grants access AND could use or grant it to itself
+   - approves payments AND changes the limits those approvals run under
+2. Open lab2-role-members.csv. A person in two roles holds both sets of permissions.
+   Find anyone whose combined roles break segregation of duties.
+3. Look at who is in PAY-HUB-Operators. Should a technical group hold business rights?
+4. Mark which of your conflicts the Day 2 attacker actually used, and when.
+
+RECORD
+Role or person | The two permissions in conflict | Used on Thursday to Saturday? | Fix
+
+PART B · THE EXCEPTION COURT (20 minutes, whole class)
+The trainer plays the Head of Payments and asks the court for three exceptions to
+maker-checker. Seven minutes per exception: the petition, questions, then the ruling.
+
+EXCEPTION 1
+"On Fridays and Saturdays one officer covers treasury operations alone. Let the weekend
+officer approve her own payments up to SAR 5,000,000. Clients cannot wait until Sunday."
+
+EXCEPTION 2
+"Keep the weekend auto-approval of new beneficiaries. Suppliers get paid late otherwise,
+and the supervisor checks the list on Sunday morning anyway."
+
+EXCEPTION 3
+"Let the IT service desk add people to the payment groups at night without a ticket
+when someone is sick. The ticket can be raised the next day."
+
+THE COURT
+01 CISO (presiding)        Rules on each exception and gives the reason.
+02 Treasury Ops Supervisor Covers the weekend. Tired of being called at 2 am.
+03 Compliance              What SAMA expects of dual control in payments.
+04 Risk                    The worst case, and how likely it is.
+05 Fraud                   How would a fraudster use this exception?
+06 Internal audit          What evidence would prove the condition was followed?
+07 IT and identity         What the systems can really do: remote approval, limits, alerts.
+08 Corporate banking       Clients want weekend payments. Argues for them, honestly.
+09 Operations              Who is on call, and what happens at 3 am?
+
+RULES
+1. Every member asks at least one question across the three exceptions.
+2. A ruling is one of: FIRM NO (with an alternative that keeps the business moving)
+   or SAFE YES (with conditions).
+3. A condition must be specific: who, how much, for how long, who checks it, and
+   what the SOC sees.
+4. The Head of Payments may appeal one ruling once, with a new argument.
+
+RECORD FOR EACH EXCEPTION
+Exception | Ruling | Conditions or alternative | Who owns it | How audit will check it

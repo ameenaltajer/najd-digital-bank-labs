@@ -1,0 +1,58 @@
+LAB 5 · RED TEAM AGAINST BLUE TEAM
+Najd Digital Bank (fictional) · The identity kill chain
+
+PART A · ON YOUR OWN (5 minutes)
+Open lab5-control-cards.csv. Pick EXACTLY FIVE cards, 10 points at most.
+For each card write one line: which step of Thursday to Saturday it breaks.
+
+PART B · THE GAME (17 minutes, whole class)
+Teams: RED (3 people) and BLUE (6 people). The trainer referees.
+
+1. Red goes to a breakout room for 3 minutes and reads the RED TEAM section below.
+   Blue stays in the main room and agrees its five cards (10 points at most).
+   BLUE: do not read the red team section.
+2. Blue plays its five cards face up.
+3. Red walks one route at a time, one step at a time. For each step red says what it does.
+   Blue names a card that breaks the step, or says "pass".
+   - A step is broken only if a card clearly stops it. The trainer rules on arguments.
+   - If a step is broken, that route is closed. Red moves to another route.
+4. Red wins if ANY route reaches the money. Blue wins if every route is closed.
+5. Then the whole class (5 minutes) agrees the identity plan for the board: the top five
+   actions, each with an owner and a date.
+
+RECORD
+Blue's five cards | Points | Route and step each one closed | Winner
+The board plan: action | owner | date
+
+===================================================================
+RED TEAM ONLY · BLUE, STOP READING HERE
+===================================================================
+
+You are the same group that hit Najd last week. You want money out of the bank.
+You have three routes. You may try them in any order. Read each step aloud when you play it.
+
+ROUTE A · THE REPLAY (you need a maker AND a checker)
+A1  Phish a staff member's password with a lookalike page, then push-bomb their MFA
+    until they approve.
+A2  Register your own authenticator on their account so you can come back any time.
+A3  Connect to the VPN as them from your own laptop, abroad.
+A4  From inside, password-spray the directory. Take an account with an old password
+    from a breach dump: ideally the service desk lead.
+A5  Use it to create a new account and add it to the payments operators group.
+A6  With that account, create a new beneficiary on a Friday night and a large payment to it.
+A7  You still need a checker. Phone the IT help desk as the weekend treasury officer,
+    say you are locked out, and get her password and MFA reset.
+A8  Approve and release the payment as her. MONEY.
+
+ROUTE B · THE API (no login needed)
+B1  Forge an admin token for the Instant Transfer API (alg: none, role: admin).
+B2  Send instant transfers to your accounts. MONEY.
+
+ROUTE C · THE LEAVER'S KEY (no person needed)
+C1  Use the cloud access key of a contractor who left in June. It still works.
+C2  The key's role can do anything (* on *). Call the transfer service directly from
+    inside the cloud account. MONEY.
+
+RED TEAM TIPS
+- Play the route blue seems least ready for first.
+- If a card only makes a step harder, argue that the step still works. The referee decides.

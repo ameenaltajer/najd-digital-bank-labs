@@ -1,0 +1,13 @@
+option,method,can_be_used_for,phishing_resistance_0_to_5,user_friction,cost_points,notes
+O1,SMS one-time code,Any journey,1,Low,1,SIM swap; a fake page can relay the code in real time
+O2,Push approval (approve or deny),"Staff journeys on the staff identity provider (VPN, email)",1,Very low,1,MFA fatigue: Thursday 12:07
+O3,Push with number matching and sign-in details,"Staff journeys on the staff identity provider (VPN, email)",2,Low,2,No blind taps. A live fake page can still relay the number
+O4,Authenticator app code (TOTP),Any journey,2,Medium,2,Can be typed into a fake page
+O5,Hardware one-time code token,Staff journeys,2,Medium,3,"Same weakness as O4, plus shipping and replacing tokens"
+O6,"Customer passkey in the Najd app, bound to the device",J1 customer app only,5,Very low,3,Recovery for a new phone: SMS plus a 24-hour wait before new beneficiaries
+O7,Staff passkeys on managed laptops (built-in authenticator),J2 staff VPN and J6 email (one identity provider),5,Very low,4,Needs managed devices. Keep O3 as the fallback
+O8,"FIDO2 security keys for every privileged user (about 60 people, two keys each)","J3 admin console, J5 SWIFT, J7 cloud console",5,Low,5,"One program, three journeys. Root and break-glass keys kept in the vault"
+O9,FIDO2 security keys for vendor users (about 140 people at 35 suppliers),J4 vendor portal,5,Medium,4,"Shipping keys to suppliers, and replacing lost ones"
+O10,"Help desk verification: callback to the HR number, manager approval in the ticket",J8 help desk reset,not a login factor,Medium,2,No password or MFA reset without both
+O11,"Delete the exception ""inside the office, MFA not required""",J2 staff VPN and J6 email,removes a gap,Low,0,A policy change. Zero points
+O12,App code (TOTP) plus a callback to the supplier before any bank detail change,J4 vendor portal,3,Medium,2,"The callback uses the number on file, never the one in the request"

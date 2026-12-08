@@ -1,0 +1,61 @@
+NAJD DIGITAL BANK · DAY 4 BRIEFING
+Identity: who gets in, and what they can do
+
+Najd Digital Bank is fictional. Every name, address and domain in these files is synthetic.
+
+WHERE WE ARE
+On Monday you ran the breach. On Tuesday you rebuilt the walls. Today the CISO
+reads the incident report once more and underlines one word on every line: identity.
+
+- Thursday 11:43  The procurement manager (n.aldossari) typed her password into a fake page.
+- Thursday 12:07  Six MFA pushes in nine minutes. The sixth was approved.
+- Thursday 12:09  The attacker registered their own authenticator, "SM-A515".
+- Thursday 12:40  A supplier's IBAN was changed in the vendor portal. No second check.
+- Friday 02:14    A password spray from VPN address 10.99.8.23. The IT Service Desk
+                  Lead (k.alharbi) fell: his old password was in a breach dump.
+- Friday 02:47    His account created svc-payreport and added it to PAY-HUB-Operators.
+- Saturday 01:31  svc-payreport created payment PAY-2026-120533 for SAR 4,800,000.
+                  Maker-checker refused it: the maker cannot approve their own payment.
+- Saturday 01:40  A forged admin token (alg: none) moved money through the Instant
+                  Transfer API. Nobody logged in at all.
+And from yesterday's cloud review: a role with * on *, console MFA on 6 of 11 users,
+and an access key that belongs to a contractor who left.
+
+One identity control worked: maker-checker. Today you build the rest.
+
+TODAY: FIVE REVIEWS
+1. Authentication        Rate eight login journeys. Then the MFA council: 20 points.
+2. Authorization         Find the conflicts in the payments role matrix. Then the
+                         exception court: three weekend exceptions to maker-checker.
+3. Privileged access     Review 40 privileged accounts. Then a live vishing drill
+                         against the help desk.
+4. Identity lifecycle    The quarterly access review: three files that should agree.
+                         Then the certification committee.
+5. The kill chain        Pick five control cards. Then red team against blue team.
+
+HOW EACH REVIEW WORKS
+- First, on your own: read the file and form your own view (5 to 17 minutes).
+- Then, as a group: defend it, challenge others, and agree one answer together.
+- Every "no" needs an alternative. Every "yes" needs conditions and an owner.
+
+FILES
+lab1-login-journeys.txt          Lab 1: eight login journeys and the council rules
+lab1-mfa-options.csv             Lab 1: the MFA options, what they resist and what they cost
+lab2-role-matrix.csv             Lab 2: six payments roles, twelve permissions
+lab2-role-members.csv            Lab 2: who holds which role
+lab2-exception-court.txt         Lab 2: the three exceptions and the court seats
+lab3-privileged-accounts.csv     Lab 3: 40 privileged accounts
+lab3-vishing-drill.txt           Lab 3: drill rules, the agent sheet, caller cards, scoring
+lab4-hr-roster.csv               Lab 4: the HR roster (the source of truth)
+lab4-directory-export.csv        Lab 4: the directory accounts and groups
+lab4-app-access.csv              Lab 4: access inside the business applications
+lab4-certification.txt           Lab 4: the certification committee
+lab5-control-cards.csv           Lab 5: twelve control cards and their costs
+lab5-red-vs-blue.txt             Lab 5: the game rules (red team section: red only)
+
+TODAY'S DATE IN THE FILES
+Wednesday 9 December 2026. "Today" in every file means this date.
+
+ONE RULE
+These files are synthetic, so you may paste them into an AI tool.
+Never do that with real bank data, real account lists or real logs.

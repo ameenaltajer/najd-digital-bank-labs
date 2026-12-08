@@ -1,0 +1,54 @@
+LAB 4 · THE QUARTERLY ACCESS REVIEW AND THE CERTIFICATION COMMITTEE
+Najd Digital Bank (fictional) · Q4 2026 access review
+
+PART A · ON YOUR OWN (17 minutes)
+Three files should tell the same story. They do not.
+  lab4-hr-roster.csv          Who works here, in which job, since when. The source of truth.
+  lab4-directory-export.csv   Every directory account: enabled or not, last logon, groups.
+  lab4-app-access.csv         Roles inside the business applications.
+Today is 9 December 2026.
+
+Match the files on user_id (a filter, a pivot table or VLOOKUP helps). Find:
+1. LEAVERS STILL ACTIVE: status "left" in HR, still enabled or still holding app roles.
+   Did any of them sign in AFTER their end date?
+2. MOVERS WHO KEPT OLD ACCESS: a last_move_date in HR, and groups or app roles that
+   belong to the previous department.
+3. ORPHANS: accounts in the directory with no person in HR. Who owns them?
+4. TOXIC COMBINATIONS: one person who holds both halves of a control, across groups or
+   applications. Examples: make and check payments; edit payroll bank details and
+   process payments; create accounts and hold payment rights; IT admin and payments.
+5. DORMANT: enabled accounts with no logon for more than 90 days.
+
+RECORD
+user_id | Finding type | Evidence (file and column) | Revoke or certify | Reason
+
+PART B · THE CERTIFICATION COMMITTEE (30 minutes, whole class)
+Each of you owns one department. The trainer plays your managers and the business
+heads, and they will push back.
+
+THE COMMITTEE
+01 Internal audit (chair)   Runs the committee. Challenges every quick "certify".
+02 Treasury Operations      s.alqahtani, tro.*, trs.*, ops.swift*
+03 Accounts Payable         r.almutairi, ap.clerk*, hr.analyst.03
+04 Procurement              n.aldossari, proc.officer*
+05 IT Service Desk          k.alharbi, it.sd*, tro.officer03, svc-payreport
+06 IT Infrastructure        it.ops*, it.admin05, it.net01, temp.migration, test.user01
+07 Human Resources          hr.*, the payroll system
+08 Call center and branches cc.*, teller.*
+09 Digital and cloud        dig.cloud*, it.infra02, cnt.qimma02
+
+HOW IT RUNS
+1. Each owner reads out the lines they flagged in their department (about 3 minutes).
+2. For each line the owner says CERTIFY or REVOKE, with a reason.
+3. The manager (the trainer) may push back. The owner may change the decision once,
+   only for a specific reason with an end date. "He might need it" is not a reason.
+4. The chair may send any decision back once, with one question.
+5. A revoke needs an action owner and a date. A certify needs a reason that would
+   satisfy an auditor next quarter.
+
+RUBBER STAMP WATCH
+The chair keeps a tally: how many lines were certified in under ten seconds, and how many
+decisions changed after the manager pushed back. Read both numbers out at the end.
+
+RECORD FOR EACH DECISION
+user_id | System or group | CERTIFY or REVOKE | Reason | Action owner | Date

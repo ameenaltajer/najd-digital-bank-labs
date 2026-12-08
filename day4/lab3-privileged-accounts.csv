@@ -1,0 +1,41 @@
+account,account_type,system,privilege,owner,owner_status,created,password_last_changed,last_login,mfa,in_pam_vault,interactive_login,notes
+adm-m.alshehri,named admin,T24 core banking,T24 administrator,m.alshehri,active,2023-02-11,2026-11-02,2026-12-06,push,no,yes,Personal admin account
+t24-admin,shared admin,T24 core banking,T24 super user,IT Core Banking (6 admins),shared,2019-05-20,2024-03-11,2026-12-07,none,no,yes,One password known to six administrators
+svc-payreport,service,PAY-HUB,Member of PAY-HUB-Operators,,,2026-12-04,2026-12-04,2026-12-05,none,no,yes,Created 2026-12-04 02:44 by k.alharbi. Last login from PAYWS-02
+k.alharbi,named user with admin rights,Active Directory,Account Operators; reset passwords; reset MFA devices,k.alharbi,active,2018-09-02,2023-01-15,2026-12-08,push,no,yes,IT Service Desk Lead
+administrator,built-in admin,Active Directory,Domain Admins,IT Infrastructure,shared,2015-03-01,2022-06-30,2026-11-30,none,no,yes,"Built-in domain account, enabled"
+adm-it.ops03,named admin,Active Directory,Domain Admins,it.ops03,active,2021-04-11,2026-10-14,2026-12-08,push,no,yes,
+adm-it.ops07,named admin,Active Directory,Domain Admins,it.ops07,left 2026-08-31,2020-01-12,2026-05-02,2026-10-02,push,no,yes,
+adm-it.ops11,named admin,Active Directory,Server Operators,it.ops11,moved to PMO 2026-05-01,2021-08-03,2026-02-11,2026-11-25,push,no,yes,
+adm-it.admin05,named admin,Active Directory and virtualization,Domain Admins; virtualization admin,it.admin05,active,2022-07-19,2026-09-01,2026-12-07,push,no,yes,
+adm-it.net01,named admin,Firewalls,Network administrator,it.net01,active,2019-10-01,2026-08-20,2026-12-08,push,no,yes,
+adm-it.dba01,named admin,Databases,Database administrator,it.dba01,active,2019-06-21,2026-09-30,2026-12-08,push,no,yes,
+adm-it.sec01,named admin,Security tools,SIEM and EDR administrator,it.sec01,active,2021-01-17,2026-10-05,2026-12-09,hardware token,yes,yes,Checked out through the vault
+adm-hr.sys01,application admin,HR and payroll system,Payroll administrator,hr.sys01,active,2020-09-14,2026-07-30,2026-12-03,push,no,yes,
+pay-hub-admin,application admin,PAY-HUB,Role configuration and limits,pay.admin01,active,2021-05-05,2025-12-01,2026-11-18,push,no,yes,
+mail-admin,shared admin,Email,Email organization administrator,IT Infrastructure,shared,2016-04-04,2023-09-09,2026-12-02,push,no,yes,MFA pushes go to one phone kept in the server room
+svc-backup,service,Backup server BKP01,Domain Admins,it.infra02,moved to Digital 2026-03-01,2017-11-05,2021-02-14,2026-12-09,none,no,yes,Password never expires
+svc-sql-ib,service,Internet banking database,Database sysadmin,it.dba01,active,2019-06-21,2023-06-21,2026-12-09,none,no,no,Password stored in the app config file on two servers
+svc-scan,service,Vulnerability scanner,Local admin on servers,it.sec01,active,2022-01-10,2026-11-15,2026-12-08,none,yes,no,Password rotated monthly by the vault
+svc-edr,service,EDR console,EDR tenant admin,it.sec01,active,2023-03-03,2026-10-30,2026-12-09,none,yes,no,Password rotated by the vault
+svc-hrsync,service,HR to directory sync,Create and disable directory accounts,it.ops03,active,2023-05-21,2026-11-21,2026-12-09,none,yes,no,Rotated by the vault
+svc-batch01,service,PAY-HUB,Member of PAY-HUB-Operators,pay.admin01,active,2020-06-30,2024-06-30,2026-12-09,none,no,no,Nightly settlement batch
+svc-swift-mq,service,SWIFT Alliance,Message queue connector,ops.swift01,active,2020-08-08,2025-08-08,2026-12-09,none,no,no,Password changed by hand once a year
+svc-firewall-api,service,Firewall manager,Rule administrator,it.net01,active,2020-03-15,2020-03-15,2026-12-08,none,no,no,Used by the automation scripts
+svc-atm-switch,service,ATM switch,Switch administrator,it.cards01,active,2018-02-20,2019-11-11,2026-12-09,none,no,yes,
+svc-reporting-old,service,Data warehouse,Database owner,,,2016-08-08,2016-08-08,2024-01-30,none,no,yes,Owner unknown
+swift-op01,named operator,SWIFT Alliance,Payment operator (maker),ops.swift01,active,2020-08-08,2026-10-01,2026-12-08,hardware token,no,yes,
+swift-op02,named operator,SWIFT Alliance,Payment verifier (checker),ops.swift02,active,2021-02-01,2026-10-01,2026-12-08,hardware token,no,yes,
+swift-lso,named admin,SWIFT Alliance,Left security officer,it.sec01,active,2020-08-08,2026-06-01,2026-11-12,hardware token,yes,yes,
+swift-rso,named admin,SWIFT Alliance,Right security officer,it.ops07,left 2026-08-31,2020-08-08,2026-03-01,2026-08-20,hardware token,no,yes,
+hsm-admin-card,smart cards (two holders),Payment HSM,HSM security officer,it.sec01 and it.cards01,active,2021-09-09,n/a,2026-09-15,smart card + PIN,n/a,yes,Needs both cards present
+bg-domain-01,break-glass,Active Directory,Domain Admins,CISO office,active,2022-05-05,2026-06-15,2026-06-15,hardware token,yes,yes,"Sealed in the vault, two people to open, alarm on use. Tested June 2026"
+bg-domain-02,break-glass,Active Directory,Domain Admins,IT Infrastructure,shared,2018-02-02,2018-02-02,never,none,no,yes,Password on paper in an envelope in the data center safe
+temp.migration,temporary admin,Active Directory,Domain Admins,,,2024-02-18,2024-02-18,2025-11-03,none,no,yes,Created for the 2024 data center migration; ticket closed
+test-admin,test account,T24 core banking (production),T24 administrator,,,2022-10-10,2022-10-10,2026-07-19,none,no,yes,"Created in UAT, copied to production with the user table"
+vendor-qimma-support,vendor,VPN and Transfer API servers,Local admin on the API servers,Qimma Pay,vendor,2025-02-10,2025-02-10,2026-12-01,none,no,yes,"Always enabled, no end date. Shared by the vendor support team"
+cloud-root,cloud root,Cloud account itapi-prod,Everything in the account,Qimma Pay,vendor,2024-05-01,2025-01-20,2026-12-05,none,no,yes,Root access keys exist
+cloud-ci-deploy,cloud access key,Cloud account itapi-prod,Role itapi-app-role (Action * Resource *),cnt.qimma02,left 2026-06-30,2025-09-30,2025-09-30,2026-11-28,n/a,no,no,Long-lived access key
+dig.cloud01,cloud console user,Cloud account itapi-prod,Administrator,dig.cloud01,active,2024-05-02,2026-09-09,2026-12-08,authenticator app,no,yes,
+dig.cloud02,cloud console user,Cloud account itapi-prod,Administrator,dig.cloud02,active,2024-05-02,2025-04-18,2026-12-07,none,no,yes,
+adm-it.cards01,named admin,Card management system,Card system administrator,it.cards01,active,2020-12-01,2026-11-03,2026-12-08,push,no,yes,

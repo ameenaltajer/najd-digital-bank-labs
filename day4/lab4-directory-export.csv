@@ -1,0 +1,45 @@
+user_id,enabled,last_logon,created,groups,description
+f.alotaibi,TRUE,2026-12-08,2019-01-06,Exec-Users; VPN-Users,CEO
+s.alqahtani,TRUE,2026-12-08,2021-03-14,Treasury-Users; PAY-HUB-TRO; VPN-Users,
+tro.officer02,TRUE,2026-12-08,2022-05-01,Treasury-Users; PAY-HUB-TRO,
+tro.officer04,TRUE,2026-12-07,2023-09-10,Treasury-Users; PAY-HUB-TRO,
+tro.officer05,TRUE,2026-12-08,2024-02-04,Treasury-Users; PAY-HUB-TRO,
+trs.sup01,TRUE,2026-12-08,2020-11-22,Treasury-Users; PAY-HUB-TRS,
+trs.sup02,TRUE,2026-12-08,2022-01-09,Treasury-Users; PAY-HUB-TRS; PAY-HUB-TRO,TRO added 2025-06-01 for Hajj cover
+trs.head01,TRUE,2026-12-08,2018-04-01,Treasury-Users; Managers,
+ops.swift01,TRUE,2026-12-08,2020-08-08,Treasury-Users; SWIFT-Operators,
+ops.swift02,TRUE,2026-12-08,2021-02-01,Treasury-Users; SWIFT-Operators,
+r.almutairi,TRUE,2026-12-08,2019-04-07,Finance-Users; AP-Users; PAY-HUB-APS; Vendor-Master-Approvers,
+ap.clerk01,TRUE,2026-12-08,2021-06-13,Finance-Users; AP-Users,
+ap.clerk02,TRUE,2026-12-07,2022-03-20,Finance-Users; AP-Users,
+ap.clerk03,TRUE,2026-12-08,2024-08-18,Finance-Users; AP-Users,
+ap.clerk04,TRUE,2026-11-19,2022-10-02,Finance-Users; AP-Users; VPN-Users,
+hr.analyst.03,TRUE,2026-12-08,2021-01-10,Finance-Users; AP-Users; HR-Users; HR-Payroll-Editors,
+n.aldossari,TRUE,2026-12-08,2020-02-16,Procurement-Users; PAY-HUB-PRM; Vendor-Master-Approvers; VPN-Users,Password reset 2026-12-06 after incident
+proc.officer01,TRUE,2026-12-08,2022-11-06,Procurement-Users,
+proc.officer02,TRUE,2026-12-08,2025-01-12,Procurement-Users,
+k.alharbi,TRUE,2026-12-08,2018-09-02,IT-ServiceDesk; Account Operators; PAY-HUB-ITSD,Password reset 2026-12-06 after incident
+it.sd01,TRUE,2026-12-08,2019-03-03,IT-ServiceDesk; Password-Reset-Operators,
+it.sd02,TRUE,2026-12-08,2021-07-04,IT-ServiceDesk; Password-Reset-Operators,
+tro.officer03,TRUE,2026-12-08,2023-01-15,IT-ServiceDesk; Password-Reset-Operators; Treasury-Users; PAY-HUB-TRO,
+it.ops03,TRUE,2026-12-08,2017-05-14,IT-Infrastructure; VPN-Users,Admin account: adm-it.ops03
+it.ops07,TRUE,2026-10-02,2020-01-12,IT-Infrastructure; VPN-Users,Admin account: adm-it.ops07
+it.admin05,TRUE,2026-12-08,2022-07-17,IT-Infrastructure; PAY-HUB-Operators; VPN-Users,Admin account: adm-it.admin05
+it.net01,TRUE,2026-12-08,2019-10-01,IT-Infrastructure; VPN-Users,
+it.head01,TRUE,2026-12-08,2016-02-07,IT-Infrastructure; Managers,
+m.alshehri,TRUE,2026-12-08,2018-06-10,IT-CoreBanking; VPN-Users,Admin account: adm-m.alshehri
+hr.officer02,TRUE,2026-12-08,2020-05-17,HR-Users; HR-Payroll-Editors,
+hr.sys01,TRUE,2026-12-08,2020-09-13,HR-Users; HR-Payroll-Admins,
+hr.analyst.01,TRUE,2026-12-08,2023-04-02,HR-Users,
+cc.sup01,TRUE,2026-12-08,2019-12-01,CallCenter-Users; CallCenter-Supervisors,
+cc.agent07,TRUE,2026-12-08,2022-02-13,CallCenter-Users,
+cc.agent12,TRUE,2026-12-08,2023-06-25,CallCenter-Users,
+teller.014,TRUE,2026-12-08,2021-09-05,CallCenter-Users; Branch07-Tellers; Branch07-Cash-Vault,
+teller.022,TRUE,2026-05-13,2022-04-17,Branch11-Tellers,
+dig.cloud01,TRUE,2026-12-08,2024-04-28,Digital-Users; Cloud-Admins,
+dig.cloud02,TRUE,2026-12-07,2024-04-28,Digital-Users; Cloud-Admins,
+it.infra02,TRUE,2026-12-08,2017-11-01,Digital-Users; IT-Infrastructure; Backup-Operators,Owner of svc-backup
+cnt.qimma02,TRUE,2026-06-28,2025-03-01,Contractors; VPN-Vendors; Cloud-Admins,Contract ends 2026-06-30
+svc-payreport,TRUE,2026-12-05,2026-12-04,PAY-HUB-Operators,Payment reporting
+temp.migration,TRUE,2025-11-03,2024-02-18,Domain Admins,DC migration 2024
+test.user01,FALSE,2025-02-11,2023-03-01,Test-Accounts,Disabled test account
